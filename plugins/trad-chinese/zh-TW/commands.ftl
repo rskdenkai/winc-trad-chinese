@@ -13,7 +13,7 @@ cmd-switch-header-source = 切換標頭檔案/原始檔
 cmd-go-to-related-file = 轉到相關檔案
 cmd-go-to-type-definition = 轉到型別定義
 cmd-open-link = 開啟連結
-cmd-find-references = 查詢引用
+cmd-find-references = 尋找引用
 cmd-go-back = 後退
 cmd-go-forward = 前進
 cmd-jump-history = 顯示跳轉歷史
@@ -175,17 +175,17 @@ cmd-shrink-selection = 縮小選區
 cmd-select-line = 選取整行
 cmd-add-cursor-above = 在上方新增游標
 cmd-add-cursor-below = 在下方新增游標
-cmd-add-next-occurrence = 將選擇新增到下一個匹配項
-cmd-skip-to-next-occurrence = 將上次選擇移動到下一個匹配項
-cmd-select-all-occurrences = 選擇所有匹配項
+cmd-add-next-occurrence = 將選擇新增到下一個相符項目
+cmd-skip-to-next-occurrence = 將上次選擇移動到下一個相符項目
+cmd-select-all-occurrences = 選擇所有相符項目
 cmd-remove-secondary-cursors = 只保留主游標
 cmd-add-cursors-to-line-ends = 在行尾新增游標
 cmd-cursor-undo = 復原游標操作
 cmd-cursor-redo = 重做游標操作
-cmd-column-select-up = 列選擇：向上
-cmd-column-select-down = 列選擇：向下
-cmd-column-select-left = 列選擇：向左
-cmd-column-select-right = 列選擇：向右
+cmd-column-select-up = 欄選擇：向上
+cmd-column-select-down = 欄選擇：向下
+cmd-column-select-left = 欄選擇：向左
+cmd-column-select-right = 欄選擇：向右
 cmd-jump-to-bracket = 轉到括號
 cmd-transform-to-uppercase = 轉換為大寫
 cmd-transform-to-lowercase = 轉換為小寫
@@ -231,22 +231,22 @@ cmd-format-selection = 格式化所選內容
 cmd-fix = 修復問題
 cmd-compare-with-clipboard = 與剪貼簿比較
 cmd-compare-with-saved = 與已儲存的版本比較
-cmd-find = 查詢
+cmd-find = 尋找
 cmd-replace = 取代
-cmd-find-next = 查詢下一個
+cmd-find-next = 尋找下一個
 cmd-highlight-word = 切換關鍵詞高亮
 cmd-clear-word-highlights = 清除關鍵詞高亮
-cmd-find-previous = 查詢上一個
+cmd-find-previous = 尋找上一個
 cmd-replace-one = 取代此處
 cmd-replace-all = 全部取代
-cmd-select-all-matches = 選擇所有查詢結果
+cmd-select-all-matches = 選擇所有尋找結果
 cmd-toggle-case = 區分大小寫
 cmd-toggle-word = 全字匹配
 cmd-toggle-regex = 使用正規表示式
 cmd-filter-lines = 只顯示匹配的行
-cmd-find-in-files = 在檔案中查詢
+cmd-find-in-files = 在檔案中尋找
 cmd-replace-in-files = 在檔案中取代
-cmd-open-search-dialog = 在檔案中查詢（對話方塊）
+cmd-open-search-dialog = 在檔案中尋找（對話方塊）
 cmd-replace-all-in-files = 在檔案中全部取代
 cmd-next-result = 下一個搜尋結果
 cmd-previous-result = 上一個搜尋結果
@@ -255,7 +255,7 @@ cmd-delete-file = 刪除
 cmd-delete-file-permanently = 永久刪除
 cmd-open-selected = 開啟
 cmd-preview-selected = 開啟（焦點保留在檔案樹）
-cmd-find-in-folder = 在目錄中查詢…
+cmd-find-in-folder = 在目錄中尋找…
 cmd-collapse-all-folders = 摺疊所有目錄
 cmd-toggle-sidebar = 顯示或隱藏側欄
 cmd-focus-sidebar = 聚焦到側欄
@@ -276,7 +276,7 @@ window-always-on-top-off = 已取消視窗置頂
 cmd-theme-auto = 主題：跟隨系統
 cmd-theme-light = 主題：淺色
 cmd-theme-dark = 主題：深色
-cmd-toggle-sticky-scroll = 切換粘滯滾動
+cmd-toggle-sticky-scroll = 切換黏滯滾動
 cmd-toggle-vim-mode = 切換 Vim 模式
 cmd-toggle-word-wrap = 切換自動換行
 cmd-toggle-minimap = 切換縮圖
@@ -313,7 +313,7 @@ cmd-git-go-to-child-commit = Git：轉到子提交
 cmd-git-go-to-parent-commit = Git：轉到父提交
 cmd-git-refresh-log = Git：重新整理記錄
 cmd-git-show-output = Git：顯示輸出
-cmd-git-generate-commit-message = Git：生成提交資訊
+cmd-git-generate-commit-message = Git：生成提交訊息
 cmd-git-clone = Git：克隆儲存庫…
 cmd-git-init = Git：初始化儲存庫
 cmd-git-switch-repository = Git：切換儲存庫
@@ -377,7 +377,7 @@ cmd-terminal-6 = 終端：聚焦第 6 個分頁
 cmd-terminal-7 = 終端：聚焦第 7 個分頁
 cmd-terminal-8 = 終端：聚焦第 8 個分頁
 cmd-terminal-9 = 終端：聚焦第 9 個分頁
-cmd-find-in-terminal = 終端：查詢
+cmd-find-in-terminal = 終端：尋找
 cmd-toggle-terminal-position = 終端：切換面板位置
 cmd-install-shell-command = Shell 命令：安裝 winc 命令
 cmd-uninstall-shell-command = Shell 命令：解除安裝 winc 命令
@@ -434,7 +434,7 @@ cmd-cli-usage =
                             開啟遠端主機上的目錄和其中的檔案（需要啟用遠端模組）
       winc -                讀取標準輸入（例如 cargo build 2>&1 | winc -）
       winc plugin new [--code] 外掛標識 [-o 目錄]
-                            建立含範例命令、外掛列按鈕和翻譯的外掛目錄（預設以標識命名）。加上 --code 則建立程式碼外掛：頁面由 Python 指令碼繪製，含標籤列按鈕、選項和鍵盤動作
+                            建立含範例命令、外掛工具列按鈕和翻譯的外掛目錄（預設以標識命名）。加上 --code 則建立程式碼外掛：頁面由 Python 指令碼繪製，含標籤列按鈕、選項和鍵盤動作
       winc plugin check [目錄]
                             檢查外掛目錄（預設為目前目錄）並列出問題
       winc plugin pack [目錄] [-o 檔案.zip]
@@ -449,7 +449,7 @@ cmd-cli-usage =
                             三路合併，在結果檔案中解決衝突（例如 git mergetool：winc -w -m "$LOCAL" "$REMOTE" "$BASE" "$MERGED"）
       -a, --add             將目錄新增到目前視窗的專案中（例如 winc -a .）
       -w, --wait            檔案的分頁全部關閉後再退出（例如 git config core.editor "winc -w"）
-      -n, --new-instance    不復用正在執行的 Winc，啟動新程序（例如在 Winc 的終端中執行開發版本）
+      -n, --new-instance    不重複使用正在執行的 Winc，啟動新處理程序（例如在 Winc 的終端中執行開發版本）
       -h, --help            顯示說明
       -v, --version         顯示版本號
 cmd-cli-unknown-option = 無法辨識的選項「{ $flag }」
@@ -497,7 +497,7 @@ cmd-cli-plugin-packed = 已將 { $count } 個檔案打包到 { $path }
 cmd-cli-plugin-new-needs-id = new 需要指定外掛標識，例如 acme.tools
 cmd-cli-plugin-new-invalid-id = 外掛標識「{ $id }」無效：只能使用小寫字母、數字、「.」「-」和「_」，不能以「.」結尾，也不能以 con、aux、com1 等 Windows 裝置名開頭
 cmd-cli-plugin-new-extra-argument = 多餘的引數「{ $arg }」，new 只接受一個外掛標識
-cmd-cli-plugin-new-created = 已建立 { $path }。在 Winc 中選擇「設定 → 外掛 → 新增外掛 → 載入開發外掛」以載入它。
+cmd-cli-plugin-new-created = 已建立 { $path }。在 Winc 中選擇「設定 → 外掛 → 安裝外掛 → 載入開發外掛」以載入它。
 cmd-cli-plugin-import-needs-folder = import-vscode 需要指定 VS Code 擴充套件目錄
 cmd-cli-plugin-import-unreadable = 無法讀取擴充套件目錄「{ $path }」：{ $error }
 cmd-cli-plugin-import-no-manifest = package.json 不是 JSON 物件
@@ -516,7 +516,7 @@ cmd-cli-plugin-import-converted = 已寫入 { $path }：{ $snippets } 個程式�
 
 cmd-when-editor = 編輯區
 cmd-when-markdown = Markdown 預覽
-cmd-when-editor-or-find = 編輯區、查詢列
+cmd-when-editor-or-find = 編輯區、尋找列
 cmd-when-replace-input = 取代框
 cmd-when-panel = 搜尋檢視
 cmd-when-tree = 檔案樹
@@ -528,7 +528,7 @@ cmd-when-vim = Vim 模式下由 Vim 處理
 cmd-group-general = 常用
 cmd-group-file = 檔案
 cmd-group-edit = 編輯
-cmd-group-find = 查詢
+cmd-group-find = 尋找
 cmd-group-tree = 檔案樹
 cmd-group-view = 檢視
 cmd-group-plugins = 外掛
@@ -536,7 +536,7 @@ cmd-group-plugins = 外掛
 cmd-clear-recent = 清空最近清單
 
 cmd-insert-snippet = 插入程式碼片段…
-cmd-new-plugin = 外掛：新增外掛…
+cmd-new-plugin = 外掛：建立外掛…
 cmd-new-code-plugin = 外掛：新增程式碼外掛…
 cmd-edit-snippets = 編輯程式碼片段
 cmd-edit-project-snippets = 編輯專案程式碼片段

@@ -25,27 +25,27 @@ editor-welcome-open-file = 開啟檔案
 editor-welcome-open-folder = 開啟目錄
 editor-welcome-new-file = 新增檔案
 editor-welcome-go-to-file = 轉到檔案
-editor-welcome-find-in-files = 在檔案中查詢
+editor-welcome-find-in-files = 在檔案中尋找
 editor-welcome-toggle-sidebar = 顯示或隱藏側欄
 editor-welcome-settings = 設定
 editor-line-truncated = … 此行過長，僅顯示前 { $count } 個字元
 editor-line-show-whole = 顯示整行
 editor-blame-uncommitted = 未提交
 
-## 查詢、取代和多游標。
+## 尋找、取代和多游標。
 
-editor-no-other-match = 無其他匹配項
-editor-no-match = 無匹配項
-editor-too-many-matches = 匹配項過多，僅選中前 { $count } 處
+editor-no-other-match = 無其他相符項目
+editor-no-match = 無相符項目
+editor-too-many-matches = 相符項目過多，僅選中前 { $count } 處
 editor-too-many-cursors = 游標過多，僅保留 { $count } 個
-editor-replace-none = 無可取代的匹配項
+editor-replace-none = 無可取代的相符項目
 editor-replaced = 已取代 { $count } 處
-editor-find-large-multiline = 大檔案不支援正則跨行查詢
-editor-replace-all-pending = 查詢尚未完成，請稍後再全部取代
+editor-find-large-multiline = 大檔案不支援正規表示式跨行尋找
+editor-replace-all-pending = 尋找尚未完成，請稍後再全部取代
 editor-replace-all-too-many = 匹配超過 1000000 處，無法全部取代
-editor-replace-all-gave-up = 正規表示式在部分行上回溯過多，查詢結果不完整，無法全部取代
+editor-replace-all-gave-up = 正規表示式在部分行上回溯過多，尋找結果不完整，無法全部取代
 editor-replace-too-long = 匹配的文字過長，無法取代
-editor-large-no-multi-cursor = 檔案過大，不支援多游標查詢
+editor-large-no-multi-cursor = 檔案過大，不支援多游標尋找
 
 ## 換行與摺疊。
 
@@ -75,15 +75,15 @@ editor-symbol-heading = 標題
 editor-symbol-section = 小節
 editor-definition-no-name = 游標處無可查詢的名稱
 editor-no-link = 游標處無連結
-editor-usages-not-found = 未找到「{ $name }」的其他用法
-editor-header-source-not-found = 未找到對應的標頭檔案或原始檔
+editor-usages-not-found = 找不到「{ $name }」的其他用法
+editor-header-source-not-found = 找不到對應的標頭檔案或原始檔
 editor-related-file-not-found = 此資料夾中沒有相關檔案
 editor-definition-at-caret = 游標處即為「{ $name }」的定義
-editor-definition-not-found = 未找到「{ $name }」的定義
-editor-implementation-not-found = 未找到「{ $name }」的實現
-editor-supertypes-not-found = 未找到「{ $name }」的父級型別
-editor-declaration-not-found = 未找到「{ $name }」的宣告
-editor-type-definition-not-found = 未找到「{ $name }」的型別定義
+editor-definition-not-found = 找不到「{ $name }」的定義
+editor-implementation-not-found = 找不到「{ $name }」的實現
+editor-supertypes-not-found = 找不到「{ $name }」的父級型別
+editor-declaration-not-found = 找不到「{ $name }」的宣告
+editor-type-definition-not-found = 找不到「{ $name }」的型別定義
 editor-implementation-unavailable = 語言伺服器不支援查詢實現
 editor-supertypes-unavailable = 語言伺服器不支援查詢父級型別
 editor-declaration-unavailable = 語言伺服器不支援查詢宣告
@@ -223,9 +223,9 @@ editor-vim-unsupported = Vim 模式尚不支援此命令
 editor-vim-too-large = 涉及的文字過多，未執行
 editor-vim-register-empty = 暫存器 { $name } 為空
 editor-vim-register-read-only = 暫存器 { $name } 為唯讀
-editor-vim-not-found = 未找到模式
+editor-vim-not-found = 找不到模式
 editor-vim-bad-pattern = 模式的第 { $column } 個字元處有無法辨識的寫法
-editor-vim-no-search = 尚未查詢
+editor-vim-no-search = 尚未尋找
 editor-vim-no-mark = 未設定標記 { $name }
 editor-vim-bad-command = 無法辨識的命令
 editor-vim-bad-argument = 命令的引數有誤
@@ -239,7 +239,7 @@ editor-vim-substituted-lines = 已在 { $lines } 行中取代 { $count } 處
 editor-vim-matched = { $lines } 行中有 { $count } 處匹配
 editor-vim-more-lines = 增加 { $count } 行
 editor-vim-fewer-lines = 減少 { $count } 行
-editor-vim-no-buffer = 未找到該文件
+editor-vim-no-buffer = 找不到該文件
 editor-vim-no-file = 游標處不是已有檔案的路徑
 editor-vim-file-exists = 檔案已存在，加 ! 可覆蓋
 editor-vim-file-unknown = 無法確認遠端是否已有該檔案，加 ! 寫入
@@ -305,7 +305,7 @@ hex-goto-title = 轉到偏移
 hex-goto-placeholder = 0x4E、78 或 0x10+8
 hex-goto-total = 共 { $size }
 editor-readonly-hex = 十六進位檢視只能檢視
-editor-definition-in-dependencies = 專案中沒有「{ $name }」的定義，正在依賴目錄中查詢…
+editor-definition-in-dependencies = 專案中沒有「{ $name }」的定義，正在依賴目錄中尋找…
 
 ## HTTP 請求檔案。
 
@@ -314,21 +314,21 @@ editor-http-cancel = 取消請求
 editor-http-cancelled = 已取消請求
 editor-http-received = 已收到回應：{ $status }，用時 { $millis } 毫秒
 editor-http-failed = 無法傳送請求：{ $error }
-editor-http-no-request = 游標處未找到請求
+editor-http-no-request = 游標處找不到請求
 editor-http-undefined-variable = 無法傳送請求：變數「{ $name }」未定義
 editor-http-response-title = 回應：{ $request }
 editor-http-binary-body = （二進位內容，{ $size } 位元組）
 editor-http-body-truncated = （僅顯示前 { $shown } 位元組，共 { $size } 位元組）
-editor-http-curl-missing = 未找到 curl
+editor-http-curl-missing = 找不到 curl
 editor-http-too-large = 回應過大
 
 ## 美化與壓縮 JSON。
 
-editor-json-not-found = 未找到 JSON
+editor-json-not-found = 找不到 JSON
 editor-json-invalid = 無法{ $action ->
         [compact] 壓縮
        *[pretty] 美化
-    } JSON：第 { $line } 行第 { $column } 列不符合 JSON 語法
+    } JSON：第 { $line } 行第 { $column } 欄不符合 JSON 語法
 editor-json-incomplete = 無法{ $action ->
         [compact] 壓縮
        *[pretty] 美化

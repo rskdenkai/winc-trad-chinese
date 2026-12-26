@@ -3,7 +3,7 @@
 lsp-idle = 語言伺服器 · 未啟動
 lsp-idle-name = { $server } · 未啟動
 lsp-status-searching = 語言伺服器 · 正在查詢…
-lsp-status-missing = 語言伺服器 · 未找到
+lsp-status-missing = 語言伺服器 · 找不到
 lsp-unavailable-short = 語言伺服器 · 不可用
 lsp-ready-more = { $server } +{ $count }
 lsp-starting = { $server } · 正在啟動…
@@ -16,7 +16,7 @@ lsp-elsewhere-short = { $server } · 另一個視窗
 ## 狀態項的懸停提示和查詢結果。
 
 lsp-searching = 正在查詢語言伺服器…
-lsp-missing = 未找到語言伺服器
+lsp-missing = 找不到語言伺服器
 lsp-project-selection-unknown = 專案在 lsp.select 中選擇了「{ $server }」，但 { $language } 的可選伺服器中沒有它，已改用預設伺服器
 lsp-large-file = 語言伺服器不支援大檔案
 lsp-unavailable = 此文件無法使用語言伺服器
@@ -52,7 +52,7 @@ lsp-exited = 語言伺服器已退出
 lsp-command-empty = 語言伺服器命令為空
 lsp-command-relative = 語言伺服器命令須為絕對路徑或程式名
 lsp-command-invalid = 語言伺服器命令無效：{ $error }
-lsp-command-not-found = 在本機路徑「{ $command }」下未找到可執行檔案
+lsp-command-not-found = 在本機路徑「{ $command }」下找不到可執行檔案
 lsp-host-unavailable = 無法查詢語言伺服器所在的主機
 lsp-install-window-unavailable = 請在所選主機上開啟編輯視窗，再重試安裝。
 lsp-start-failed = 無法啟動「{ $server }」
@@ -61,12 +61,12 @@ lsp-typescript-no-tsserver = TypeScript 7 不再提供「typescript-language-ser
 lsp-vue-typescript-missing = Vue 的指令碼功能需要「typescript-language-server」，請先安裝
 lsp-vue-typescript-7 = Vue 的指令碼功能需要「typescript-language-server」與 5.x 或 6.x 版本的 typescript，TypeScript 7 的語言伺服器無法載入 Vue 外掛
 lsp-vue-typescript-old = Vue 的指令碼功能需要 TypeScript { $required }+（專案目前為 { $found }）；請升級 TypeScript 或在 typescript-language-server 的初始化選項中設定「tsserver.path」
-lsp-vue-plugin-missing = 未找到「@vue/typescript-plugin」，請重新安裝「@vue/language-server」
+lsp-vue-plugin-missing = 找不到「@vue/typescript-plugin」，請重新安裝「@vue/language-server」
 
 ## 設定頁中的命令狀態。
 
 lsp-cannot-run = 無法執行
-lsp-command-missing = 未找到此命令
+lsp-command-missing = 找不到此命令
 lsp-server-detail = { $path } · { $detail }
 
 ## 格式化、程式碼操作和重新命名。
@@ -82,9 +82,9 @@ lsp-renaming = 正在重新命名…
 lsp-rename-unavailable = 語言伺服器無法重新命名此位置的符號
 lsp-edit-failed = 無法應用語言伺服器返回的修改
 
-lsp-missing-local = 在本機登入環境的 PATH 中未找到 { $servers }
-lsp-missing-wsl = 在 WSL 發行版「{ $distro }」中未找到 { $servers }
-lsp-missing-ssh = 在 SSH 主機「{ $host }」上未找到 { $servers }
+lsp-missing-local = 在本機登入環境的 PATH 中找不到 { $servers }
+lsp-missing-wsl = 在 WSL 發行版「{ $distro }」中找不到 { $servers }
+lsp-missing-ssh = 在 SSH 主機「{ $host }」上找不到 { $servers }
 lsp-status-crashed = { $server } · 已停止
 lsp-crashed = 「{ $server }」意外退出
 lsp-launch-error = 請檢查程式路徑是否正確，以及是否有執行權限。
@@ -106,5 +106,5 @@ lsp-install-server = 安裝 { $server }
 lsp-install-enable-terminal = 啟用終端並安裝 { $server }
 lsp-install-requires = 請先安裝 { $tool }，再執行「{ $command }」
 lsp-install-typescript-guide = TypeScript 7 請選擇「tsc --lsp --stdio」。如要使用舊版伺服器，請在專案中使用 TypeScript 5 或 6，再執行「{ $command }」。
-lsp-install-path = 安裝命令已執行完畢，但 Winc 未找到「{ $server }」。請檢查其所在目錄是否已加入 PATH。
+lsp-install-path = 安裝命令已執行完畢，但 Winc 找不到「{ $server }」。請檢查其所在目錄是否已加入 PATH。
 lsp-install-with-terminal = 啟用終端並安裝

@@ -13,14 +13,14 @@ terminal-module-disabled = 終端模組未啟用
 
 ## 終端元件
 
-terminal-helper-missing = 未找到終端元件，請重新安裝 Winc
+terminal-helper-missing = 找不到終端元件，請重新安裝 Winc
 terminal-helper-start-failed = 無法啟動終端元件：{ $error }
-terminal-start-not-found = 未找到程式「{ $program }」
+terminal-start-not-found = 找不到程式「{ $program }」
 terminal-start-failed = 無法啟動「{ $program }」：{ $error }
 terminal-needs-conpty = 終端需要 Windows 10 1809 或更高版本
 terminal-helper-exited = 終端元件已退出
 terminal-helper-version-mismatch = 終端元件的版本與 Winc 不一致，請重新安裝 Winc
-terminal-process-exited = 程序已退出（退出碼 { $code }）
+terminal-process-exited = 處理程序已退出（退出碼 { $code }）
 terminal-disconnected = 終端連線已斷開
 terminal-preparing = 正在準備 { $host } 上的終端…
 terminal-restart = 重新啟動
@@ -38,7 +38,7 @@ terminal-command-copied = 已複製命令
 terminal-output-restored = 以上是上次的輸出
 terminal-no-failed-commands = 無失敗的命令
 terminal-run-failed-diagnostic = 命令執行失敗：{ $command }
-terminal-no-error-location = 最後一條失敗命令的輸出中未找到檔案位置
+terminal-no-error-location = 最後一條失敗命令的輸出中找不到檔案位置
 terminal-error-position = 錯誤 { $index }/{ $total }：{ common-key-enter } 開啟
 terminal-folded-lines-unit = { $count ->
        *[other] 行
@@ -55,10 +55,10 @@ terminal-status-auth = 需要登入
 terminal-status-blocked = 需要處理
 terminal-status-error = 出錯了
 
-## 查詢
+## 尋找
 
-terminal-find-placeholder = 在終端中查詢
-terminal-find-searching = 正在查詢…
+terminal-find-placeholder = 在終端中尋找
+terminal-find-searching = 正在尋找…
 terminal-find-no-results = 無結果
 
 ## 關閉確認

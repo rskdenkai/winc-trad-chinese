@@ -1,18 +1,18 @@
-﻿{
+{
   "manifestVersion": 1,
   "type": "declarative",
   "id": "rskdenkai.trad-chinese",
   "name": "繁體中文語言包",
   "description": "為 Winc 添加繁體中文介面支援。",
-  "version": "1.0.0",
-  "winc": ">=0.1.0",
+  "version": "1.0.1",
+  "winc": ">=0.3.978",
   "license": "GPL-3.0-only",
   "contributes": {
     "localizations": [
       {
         "id": "zh-TW",
         "name": "繁體中文",
-        "path": "l10n"
+        "path": "zh-TW"
       }
     ]
   }
