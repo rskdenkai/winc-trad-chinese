@@ -2,6 +2,10 @@
 
 為 [Winc](https://github.com/DEEIX-AI/Winc) 添加繁體中文介面支援。
 
+本語言包係由簡體中文語言檔轉換並手動調整用語及細節修訂而成，但可能仍有疏漏。
+
+若有調整建議，歡迎至[議題](https://github.com/rskdenkai/winc-trad-chinese/issues)提出！
+
 ## 安裝
 > (推薦) 自動安裝
 1. 在 Winc 設定中的「插件」 -> 「添加插件」 -> 「从 Git 地址安装」。
