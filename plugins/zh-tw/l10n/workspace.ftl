@@ -15,7 +15,7 @@ workspace-tree-name-taken = 已存在同名項
 workspace-tree-cannot-rename = 無法重新命名此項
 workspace-tree-cannot-move = 無法移動此項
 workspace-tree-move-into-itself = 無法移到其自身內部
-workspace-tree-move-across-disks = 目標位於其他磁碟或檔案系統。請先複製過去，再刪除原來的專案。
+workspace-tree-move-across-disks = 目標位於其他磁碟或檔案系統。請先複製過去，再刪除原來的檔案或資料夾。
 workspace-tree-name-taken-in = 「{ $folder }」中已有同名項
 workspace-tree-target-outside = 目標不在目前目錄中
 workspace-tree-copy-into-itself = 無法複製到其自身內部
@@ -119,7 +119,7 @@ workspace-start-keymap-default = 預設
 workspace-start-section-start = 開始
 workspace-start-section-recent = 最近
 
-## 全域性搜尋
+## 全域搜尋
 
 workspace-search-placeholder = 搜尋
 workspace-search-replace-placeholder = 取代
@@ -174,7 +174,7 @@ workspace-search-include-error = 包含規則有誤：{ $error }
 workspace-search-exclude-error = 排除規則有誤：{ $error }
 workspace-search-line-copied = 已複製此行
 
-## 全域性取代
+## 全域取代
 
 workspace-replace-all-busy = 上一次全部取代尚未完成，請稍後重試
 workspace-replace-all-searching = 搜尋尚未完成，請稍後再全部取代
@@ -274,7 +274,7 @@ workspace-remote-dialog-starting = 正在啟動服務程式…
 workspace-remote-dialog-invalid-host = 主機名無效
 workspace-remote-dialog-invalid-port = 埠無效
 workspace-remote-connection-failed = SSH 連線失敗
-workspace-remote-key-permissions = 私鑰檔案許可權過寬，SSH 已忽略該金鑰。
+workspace-remote-key-permissions = 私鑰檔案權限過寬，SSH 已忽略該金鑰。
 workspace-remote-publickey-failed = 公鑰認證失敗，請檢查使用者名稱和金鑰。
 workspace-remote-auth-failed = SSH 身份驗證失敗。
 workspace-remote-host-key-changed = 主機金鑰已更改，請核實主機身份後再連線。
@@ -424,7 +424,7 @@ workspace-tip-continue-rebase = 繼續變基
 workspace-tip-finish-operation = 完成{ $operation }
 workspace-tip-amend = 修改上次提交
 workspace-tip-commit-to = 提交到 { $branch }
-workspace-tip-commit-push-to = 提交併推送 { $branch }
+workspace-tip-commit-push-to = 提交並推送 { $branch }
 workspace-tip-commit = 提交
 workspace-tip-open-file = 開啟檔案
 workspace-tip-revert-change = 回滾更改
@@ -445,7 +445,7 @@ workspace-tip-previous-change = 上一處更改
 workspace-tip-next-change = 下一處更改
 workspace-tip-previous-file = 上一個檔案
 workspace-tip-next-file = 下一個檔案
-workspace-tip-diff-inline = 切換為單列檢視
+workspace-tip-diff-inline = 切換為單欄檢視
 workspace-tip-diff-side-by-side = 切換為並排檢視
 workspace-tip-open-diff = 在差異檢視中開啟
 workspace-tip-close-esc = 關閉（Esc）
@@ -557,18 +557,18 @@ workspace-remote-reveal-unmapped = 要在本機顯示遠端的檔案，請在設
 workspace-remote-terminal = 遠端主機上的目錄只能在內建終端中開啟，請先在設定中啟用終端
 workspace-terminal-app-fallback = 終端
 workspace-open-app-failed = 無法開啟「{ $app }」：{ $error }
-workspace-deleted-on-disk-key = 「{ $name }」已從磁碟上刪除，未自動儲存；按 { $key } 重新增立
+workspace-deleted-on-disk-key = 「{ $name }」已從磁碟上刪除，未自動儲存；按 { $key } 重新建立
 workspace-watch-limit = 「{ $name }」中的目錄過多，無法實時監視，切換回視窗時更新；可提高 fs.inotify.max_user_watches
-workspace-deleted-on-disk = 「{ $name }」已從磁碟上刪除，未自動儲存；重新增立
+workspace-deleted-on-disk = 「{ $name }」已從磁碟上刪除，未自動儲存；重新建立
 workspace-save-as-dirty-elsewhere = 無法另存新檔「{ $name }」：該檔案在另一個分頁中有未儲存的修改
 workspace-save-conflict = 無法儲存「{ $name }」：檔案已被其他程式修改，請先選擇要保留的版本
 workspace-save-failed = 無法儲存「{ $name }」：{ $error }
 workspace-save-config-utf8 = 使用者設定必須使用 UTF-8 編碼，請在「透過編碼儲存」中選擇 UTF-8。
-workspace-save-config-private = 使用者設定必須以私有許可權儲存，請檢查其所在目錄的寫入許可權。
+workspace-save-config-private = 使用者設定必須以私有權限儲存，請檢查其所在目錄的寫入權限。
 workspace-save-admin = 以管理員身份重試…
 workspace-save-admin-cancelled = 已取消以管理員身份儲存
 workspace-save-admin-failed = 以管理員身份寫入失敗
-workspace-save-admin-unavailable = 無法請求管理員許可權：沒有可用的授權程式（pkexec）
+workspace-save-admin-unavailable = 無法請求管理員權限：沒有可用的授權程式（pkexec）
 workspace-save-admin-prompt = Winc 要以管理員身份儲存「{ $name }」。
 workspace-saved = 已儲存 { $name }
 workspace-move-already-open = { $names } 已在目標視窗開啟，仍保留在此視窗

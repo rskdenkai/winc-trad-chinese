@@ -4,7 +4,7 @@
 
 preview-mode-unsupported = 僅支援預覽 SVG、Markdown、CSV 和 TSV 檔案
 preview-mode-source = 程式碼
-preview-mode-split = 分列
+preview-mode-split = 分欄
 preview-mode-preview = 預覽
 
 ## 圖片無法開啟或解碼的原因
@@ -74,10 +74,10 @@ preview-markdown-insert-below = 在下方插入塊
 
 ## Markdown 表格工具列
 
-preview-table-insert-row = 插入行
-preview-table-insert-column = 插入列
-preview-table-delete-row = 刪除行
-preview-table-delete-column = 刪除列
+preview-table-insert-row = 插入列
+preview-table-insert-column = 插入欄
+preview-table-delete-row = 刪除列
+preview-table-delete-column = 刪除欄
 preview-table-delete = 刪除表格
 
 ## 表格預覽

@@ -51,7 +51,7 @@ editor-large-no-multi-cursor = 檔案過大，不支援多游標查詢
 
 editor-word-wrap-on-large = 檔案過大，無法自動換行
 editor-word-wrap-on-pending = 已開啟自動換行（大檔案模式）
-editor-word-wrap-on-table = 按列對齊的表格不支援自動換行，關閉「CSV、TSV 按列對齊」後可換行
+editor-word-wrap-on-table = 按欄對齊的表格不支援自動換行，關閉「CSV、TSV 按欄對齊」後可換行
 editor-word-wrap-on = 已開啟自動換行
 editor-word-wrap-off = 已關閉自動換行
 editor-fold-large = 檔案過大，無法摺疊
@@ -187,7 +187,7 @@ editor-open-binary = 此檔案為二進位檔案，無法開啟
 editor-open-too-large = 檔案過大（{ $size } MB），超過 { $limit } GB 的上限
 editor-unreadable-not-found = 檔案不存在
 editor-new-file = 新檔案，儲存後寫入磁碟
-editor-unreadable-permission = 無讀取許可權
+editor-unreadable-permission = 無讀取權限
 editor-unreadable-failed = 讀取失敗（{ $error }）
 editor-unsupported-image = 圖片
 editor-unsupported-workbook = 工作簿
