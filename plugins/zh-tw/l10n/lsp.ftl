@@ -26,7 +26,7 @@ lsp-progress-title-percent = { $server } · { $title } · { $percent }%
 lsp-elsewhere = 此檔案在另一個視窗中由語言伺服器提供功能
 lsp-origin-project = 使用「{ $project }」的語言伺服器
 
-## 狀態列選單和問題列表。
+## 狀態列選單和問題清單。
 
 lsp-menu = 語言伺服器
 lsp-log = 檢視伺服器記錄

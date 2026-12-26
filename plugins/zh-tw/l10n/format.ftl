@@ -1,4 +1,4 @@
-## 任務名稱。
+## 工作名稱。
 
 format-task-format = 格式化
 format-task-fix = 修復
@@ -117,7 +117,7 @@ format-failed-named = 無法{ $task ->
 
 ## 執行工具時的錯誤。
 
-format-unknown-language = 無法識別檔案的語言
+format-unknown-language = 無法辨識檔案的語言
 format-no-fixer-configured = 專案未設定 { $language } 的修復工具（{ $names }），可在設定中指定
 format-no-auto-tool = { $language } 無可自動使用的{ $task ->
         [fix] 修復

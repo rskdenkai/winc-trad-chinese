@@ -1,4 +1,4 @@
-## 選單欄與程式塢選單
+## 選單列與程式塢選單
 
 menu-edit = 編輯
 menu-emoji-symbols = 表情與符號
@@ -45,7 +45,7 @@ menu-open-with-text = 文字編輯器
 menu-copy-image = 複製圖片
 menu-copy-markdown = 複製為 Markdown
 menu-copy-link-text = 複製連結文字
-menu-copy-link-url = 複製連結地址
+menu-copy-link-url = 複製連結位址
 menu-open-recent-in-new-window = 在新視窗中開啟「{ $name }」
 menu-copied-path = 已複製路徑
 menu-copied-relative-path = 已複製相對路徑
@@ -134,12 +134,12 @@ menu-markdown-line-numbers = 顯示行號
 menu-add-bookmark = 新增書籤
 menu-remove-bookmark = 移除書籤
 menu-search-language = 搜尋語言…
-menu-detect-language = 按檔名識別
+menu-detect-language = 按檔名辨識
 menu-search-dismiss = 從結果中移除
 menu-terminal-clear = 清除終端
 menu-terminal-maximize = 最大化面板
-menu-terminal-move-right = 移到右側新分欄
-menu-terminal-move-down = 移到下方新分欄
+menu-terminal-move-right = 移到右側新分列
+menu-terminal-move-down = 移到下方新分列
 menu-terminal-move-to-right-panel = 移到右側面板
 menu-terminal-move-to-bottom-panel = 移到底部
 menu-terminal-close = 關閉終端
@@ -161,7 +161,7 @@ menu-table-align-right = 右對齊
 
 menu-new-worktree = 新增工作樹…
 menu-git = Git
-menu-git-fetch = 獲取
+menu-git-fetch = 擷取
 menu-git-pull = 拉取
 menu-git-push = 推送
 menu-git-continue = 繼續
@@ -239,8 +239,8 @@ menu-commit-check = 勾選
 menu-commit-uncheck = 取消勾選
 menu-git-stage = 暫存
 menu-git-unstage = 取消暫存
-menu-commit-list = 以列表顯示
-menu-commit-change-list = 變更列表
+menu-commit-list = 以清單顯示
+menu-commit-change-list = 變更清單
 menu-commit-sort-path = 按路徑排序
 menu-commit-sort-name = 按名稱排序
 menu-commit-sort-status = 按狀態排序
@@ -287,8 +287,8 @@ menu-shortcut-reset = 恢復預設
 menu-hex-copy-text = 按文字複製
 menu-hex-go-to = 轉到偏移…
 
-menu-clear-recent = 清空最近列表…
-menu-remove-from-recent = 從最近列表中移除
+menu-clear-recent = 清空最近清單…
+menu-remove-from-recent = 從最近清單中移除
 menu-recent-rename = 重新命名…
 menu-pin-tab = 固定分頁
 menu-unpin-tab = 取消固定分頁

@@ -47,11 +47,11 @@ common-trash-no-file-manager = 系統檔案管理服務不可用
 common-trash-failed = 無法移到{ common-trash }
 common-trash-failed-code = 無法移到{ common-trash }（錯誤程式碼 { $code }）
 common-trash-cancelled = 已取消，未移到{ common-trash }
-common-trash-unsupported = 此平臺不支援移到資源回收筒
+common-trash-unsupported = 此平台不支援移到資源回收筒
 
 ## 開啟連結（終端、Markdown 預覽）
 common-link-scheme-not-allowed = 僅支援 http、https 和 mailto 連結
-common-link-invalid = 連結地址格式無效，無法開啟
+common-link-invalid = 連結位址格式無效，無法開啟
 
 ## 新增工作樹、新增分支對話方塊
 

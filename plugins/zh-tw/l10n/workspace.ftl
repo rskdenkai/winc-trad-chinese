@@ -32,11 +32,11 @@ workspace-outline-title = 大綱
 workspace-outline-show = 顯示大綱
 workspace-open-editors = 已開啟的編輯器
 workspace-aux-move-bottom = 移到終端
-workspace-aux-move-right = 移到右側輔助欄
+workspace-aux-move-right = 移到右側輔助列
 workspace-aux-show-bottom = 顯示終端
 workspace-aux-hide-bottom = 隱藏終端
-workspace-aux-show-right = 顯示右側輔助欄
-workspace-aux-hide-right = 隱藏右側輔助欄
+workspace-aux-show-right = 顯示右側輔助列
+workspace-aux-hide-right = 隱藏右側輔助列
 workspace-outline-move-sidebar = 放回檔案樹下方
 workspace-outline-tool-expand-all = 全部展開
 workspace-outline-tool-collapse-all = 全部摺疊
@@ -108,7 +108,7 @@ workspace-start-clone = 克隆儲存庫
 workspace-start-version = 版本 { $version }
 workspace-start-module-remote = SSH 遠端
 workspace-start-theme = 主題
-workspace-start-setup-intro = 您的個性化工作臺，從這裡開始。
+workspace-start-setup-intro = 您的個人化工作台，從這裡開始。
 workspace-start-setup-done = 完成
 workspace-start-setup-next = 繼續
 workspace-start-setup-back = 返回
@@ -139,7 +139,7 @@ workspace-search-scope-directory = 目錄
 workspace-search-scope-file = 目前檔案
 workspace-search-scope-open = 開啟的檔案
 workspace-search-dock-bottom = 在終端中顯示
-workspace-search-dock-right = 在右側輔助欄中顯示
+workspace-search-dock-right = 在右側輔助列中顯示
 workspace-search-dock-tab = 搜尋
 workspace-search-empty = 輸入要查詢的文字
 workspace-search-no-folder = 開啟目錄後可查詢其中的全部檔案
@@ -300,7 +300,7 @@ workspace-remote-wsl-lost = WSL：{ $distro }（已斷開）
 workspace-remote-wsl-stalled = WSL：{ $distro }（無回應）
 workspace-port-forward = 轉發埠…
 workspace-port-open = 在瀏覽器中開啟
-workspace-port-copy = 複製本機地址
+workspace-port-copy = 複製本機位址
 workspace-port-stop = 停止轉發
 workspace-port-retry = 重新轉發
 workspace-port-forget = 不再記住
@@ -331,7 +331,7 @@ workspace-remote-not-project = 「{ $name }」不是目錄或專案檔案
 workspace-remote-no-server = 安裝包中缺少遠端服務程式，請重新安裝 Winc
 workspace-remote-server-offline =
     無法下載遠端服務程式：{ $reason }
-    下載地址：{ $url }
+    下載位址：{ $url }
     手動安裝：下載上述檔案後按一下「手動匯入…」直接選擇；或將其重新命名為 { $name } 並放入 { $dir } 後重新連線。
 workspace-remote-download-notice = 無法下載遠端服務程式：{ $reason }
 workspace-remote-error-proxy = 無法連線代理伺服器
@@ -437,7 +437,7 @@ workspace-tip-file-details = { $size } · 修改於 { $time }
 workspace-tip-missed-notices = 有未檢視的提示
 workspace-tip-notices = 最近的提示
 workspace-tip-show-as-tree = 以樹形顯示
-workspace-tip-show-as-list = 以列表顯示
+workspace-tip-show-as-list = 以清單顯示
 workspace-tip-previous-conflict = 上一處衝突
 workspace-tip-next-conflict = 下一處衝突
 workspace-tip-worktree-of = 「{ $name }」的工作樹 · { $path }
@@ -445,7 +445,7 @@ workspace-tip-previous-change = 上一處更改
 workspace-tip-next-change = 下一處更改
 workspace-tip-previous-file = 上一個檔案
 workspace-tip-next-file = 下一個檔案
-workspace-tip-diff-inline = 切換為單欄檢視
+workspace-tip-diff-inline = 切換為單列檢視
 workspace-tip-diff-side-by-side = 切換為並排檢視
 workspace-tip-open-diff = 在差異檢視中開啟
 workspace-tip-close-esc = 關閉（Esc）
@@ -501,7 +501,7 @@ workspace-reopen-failed = 無法重新開啟：{ $error }
 workspace-reopen-lossy = 部分內容無法按 { $encoding } 解碼，已以唯讀方式開啟
 workspace-indent-detected = 已從內容中檢測縮排方式：{ $indent }
 
-## 路徑欄
+## 路徑列
 
 workspace-breadcrumb-read-failed = 無法讀取：{ $error }
 workspace-breadcrumb-empty = 空目錄
@@ -579,7 +579,7 @@ workspace-picker-unavailable = 系統中無可用的檔案選擇面板。請安�
 workspace-picker-failed = 無法開啟選擇面板：{ $error }
 workspace-open-folder-failed = 無法開啟目錄「{ $name }」：{ $error }
 workspace-open-folder-unreadable = 無法讀取「{ $name }」中的內容
-workspace-recent-missing = 未找到「{ $path }」，已從最近列表中移除
+workspace-recent-missing = 未找到「{ $path }」，已從最近清單中移除
 workspace-folder-missing = 未找到「{ $path }」
 workspace-jump-list-recent = 最近開啟的目錄
 workspace-jump-list-recent-files = 最近開啟的檔案
@@ -620,7 +620,7 @@ workspace-backup-locked = 此目錄已在另一個 Winc 視窗中開啟，此視
 workspace-backup-failed = 無法備份未儲存的修改：{ $error }
 
 workspace-recent-clear = 清空
-workspace-recent-clear-title = 清空最近列表？
+workspace-recent-clear-title = 清空最近清單？
 workspace-recent-clear-detail = 僅移除最近開啟的記錄，磁碟上的檔案和目錄不會更改。
 workspace-recent-more = 更多…
 workspace-recent-remote = { $name }（{ $host }）

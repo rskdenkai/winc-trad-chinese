@@ -67,7 +67,7 @@ cmd-toggle-expanded-pane = 切換展開目前窗格
 cmd-split-terminal = 拆分終端
 cmd-split-terminal-right = 向右拆分終端
 cmd-split-terminal-down = 向下拆分終端
-cmd-move-terminal-to-group = 終端：移到新分欄
+cmd-move-terminal-to-group = 終端：移到新分列
 cmd-move-terminal-to-other-dock = 終端：移到另一側面板
 cmd-move-terminal-to-editor = 終端：移到編輯區
 cmd-new-editor-terminal = 終端：在編輯區新增
@@ -125,9 +125,9 @@ cmd-markdown-heading-5 = Markdown：五級標題
 cmd-markdown-heading-6 = Markdown：六級標題
 cmd-markdown-paragraph = Markdown：正文
 cmd-markdown-quote = Markdown：切換引用
-cmd-markdown-ordered-list = Markdown：切換有序列表
-cmd-markdown-bullet-list = Markdown：切換無序列表
-cmd-markdown-toggle-task = Markdown：切換任務勾選框
+cmd-markdown-ordered-list = Markdown：切換有序清單
+cmd-markdown-bullet-list = Markdown：切換無序清單
+cmd-markdown-toggle-task = Markdown：切換工作勾選框
 cmd-markdown-code-block = Markdown：程式碼塊
 cmd-markdown-math-block = Markdown：公式塊
 cmd-markdown-table = Markdown：插入表格
@@ -298,7 +298,7 @@ cmd-diff-copy-to-left = 複製到左側
 cmd-diff-copy-to-right = 複製到右側
 cmd-next-diff-file = 下一個檔案
 cmd-previous-diff-file = 上一個檔案
-cmd-toggle-diff-layout = 切換差異單欄檢視
+cmd-toggle-diff-layout = 切換差異單列檢視
 cmd-git-show-changes = Git：顯示差異
 cmd-diff-open-source = 差異：轉到原始檔
 cmd-git-show-all-changes = Git：顯示未提交的更改
@@ -323,7 +323,7 @@ cmd-git-new-worktree = Git：新增工作樹…
 cmd-git-switch-branch = Git：切換分支…
 cmd-git-new-branch = Git：新增分支…
 cmd-git-merge-branch = Git：合併分支…
-cmd-git-fetch = Git：獲取
+cmd-git-fetch = Git：擷取
 cmd-git-pull = Git：拉取
 cmd-git-pull-rebase = Git：拉取並變基
 cmd-git-pull-from = Git：拉取自…
@@ -340,7 +340,7 @@ cmd-git-compare-with-previous = Git：與上一版本比較
 cmd-git-selection-history = Git：顯示所選程式碼的歷史
 cmd-git-blame = Git：逐行追溯
 cmd-show-commit = Git：提交…
-cmd-git-focus-changes = Git：聚焦改動列表
+cmd-git-focus-changes = Git：聚焦改動清單
 cmd-git-revert-change = Git：回滾游標處的更改
 cmd-toggle-terminal = 聚焦或隱藏終端
 cmd-toggle-terminal-panel = 終端：顯示或隱藏面板
@@ -402,7 +402,7 @@ cmd-toggle-read-only-all = 切換全部唯讀
 cmd-toggle-read-only = 切換隻讀
 cmd-toggle-preview = 切換預覽
 cmd-show-preview-source = 僅顯示原始碼
-cmd-show-preview-split = 分欄顯示原始碼與預覽
+cmd-show-preview-split = 分列顯示原始碼與預覽
 cmd-show-preview-only = 僅顯示預覽
 cmd-preview-with = 選擇預覽方式…
 cmd-preview-reveal = 在預覽中顯示
@@ -434,7 +434,7 @@ cmd-cli-usage =
                             開啟遠端主機上的目錄和其中的檔案（需要啟用遠端模組）
       winc -                讀取標準輸入（例如 cargo build 2>&1 | winc -）
       winc plugin new [--code] 外掛標識 [-o 目錄]
-                            建立含範例命令、外掛欄按鈕和翻譯的外掛目錄（預設以標識命名）。加上 --code 則建立程式碼外掛：頁面由 Python 指令碼繪製，含標籤欄按鈕、選項和鍵盤動作
+                            建立含範例命令、外掛列按鈕和翻譯的外掛目錄（預設以標識命名）。加上 --code 則建立程式碼外掛：頁面由 Python 指令碼繪製，含標籤列按鈕、選項和鍵盤動作
       winc plugin check [目錄]
                             檢查外掛目錄（預設為目前目錄）並列出問題
       winc plugin pack [目錄] [-o 檔案.zip]
@@ -452,10 +452,10 @@ cmd-cli-usage =
       -n, --new-instance    不復用正在執行的 Winc，啟動新程序（例如在 Winc 的終端中執行開發版本）
       -h, --help            顯示說明
       -v, --version         顯示版本號
-cmd-cli-unknown-option = 無法識別的選項「{ $flag }」
+cmd-cli-unknown-option = 無法辨識的選項「{ $flag }」
 cmd-cli-bad-link = 無法開啟連結「{ $link }」：應為 winc://file/ 加絕對路徑
 cmd-cli-bad-ssh = 無法開啟「{ $link }」：應為 ssh://[使用者@]主機[:埠]/絕對路徑
-cmd-cli-ssh-mixed = ssh:// 引數必須指向同一臺主機，且不能與本機路徑一起使用
+cmd-cli-ssh-mixed = ssh:// 引數必須指向同一台主機，且不能與本機路徑一起使用
 cmd-cli-ssh-one-off = --wait 和 - 不能用於 ssh:// 引數
 cmd-cli-ssh-folders = ssh:// 引數中只能有一個目錄，其餘應為其中的檔案
 cmd-cli-add-needs-folder = --add 需要指定目錄
@@ -473,7 +473,7 @@ cmd-cli-open-failed = 無法開啟「{ $path }」：{ $error }
 cmd-cli-no-such-folder = 目錄不存在
 cmd-cli-event-loop-failed = 無法建立事件迴圈：{ $error }
 cmd-cli-plugin-needs-command = winc plugin 需要指定命令：new、check、pack 或 import-vscode
-cmd-cli-plugin-unknown-command = 無法識別的外掛命令「{ $command }」，應為 new、check、pack 或 import-vscode
+cmd-cli-plugin-unknown-command = 無法辨識的外掛命令「{ $command }」，應為 new、check、pack 或 import-vscode
 cmd-cli-plugin-extra-argument = 多餘的引數「{ $arg }」，只能指定一個外掛目錄
 cmd-cli-plugin-output-needs-file = -o 需要指定檔名
 cmd-cli-plugin-not-folder = 不是目錄
@@ -516,11 +516,11 @@ cmd-cli-plugin-import-converted = 已寫入 { $path }：{ $snippets } 個程式�
 
 cmd-when-editor = 編輯區
 cmd-when-markdown = Markdown 預覽
-cmd-when-editor-or-find = 編輯區、查詢欄
+cmd-when-editor-or-find = 編輯區、查詢列
 cmd-when-replace-input = 取代框
 cmd-when-panel = 搜尋檢視
 cmd-when-tree = 檔案樹
-cmd-when-changes = 更改列表
+cmd-when-changes = 更改清單
 cmd-when-keys-page = 快速鍵搜尋
 cmd-when-not-editor = 非編輯區
 cmd-when-terminal = 終端
@@ -533,7 +533,7 @@ cmd-group-tree = 檔案樹
 cmd-group-view = 檢視
 cmd-group-plugins = 外掛
 
-cmd-clear-recent = 清空最近列表
+cmd-clear-recent = 清空最近清單
 
 cmd-insert-snippet = 插入程式碼片段…
 cmd-new-plugin = 外掛：新增外掛…

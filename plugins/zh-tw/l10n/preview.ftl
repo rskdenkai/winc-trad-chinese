@@ -4,7 +4,7 @@
 
 preview-mode-unsupported = 僅支援預覽 SVG、Markdown、CSV 和 TSV 檔案
 preview-mode-source = 程式碼
-preview-mode-split = 分欄
+preview-mode-split = 分列
 preview-mode-preview = 預覽
 
 ## 圖片無法開啟或解碼的原因
@@ -13,7 +13,7 @@ preview-image-format-unsupported = 不支援的圖片格式
 preview-image-not-regular-file = 不是普通檔案
 preview-image-too-large = 圖片過大
 preview-image-decode-failed = 無法解碼圖片（{ $error }）
-preview-image-format-unknown = 無法識別的圖片格式
+preview-image-format-unknown = 無法辨識的圖片格式
 preview-image-empty = 圖片為空
 preview-image-dimensions-too-large = { $width } × { $height }，尺寸過大
 preview-image-size-mismatch = 解碼後的尺寸與宣告不符
@@ -21,7 +21,7 @@ preview-image-palette-unexpanded = 調色盤未展開
 preview-image-truncated = 檔案不完整
 preview-image-size-unreadable = 無法讀取圖片尺寸
 preview-image-no-frames = 圖片不包含任何幀
-preview-image-bitmap-header-unknown = 無法識別的點陣圖頭
+preview-image-bitmap-header-unknown = 無法辨識的點陣圖頭
 preview-image-width-invalid = 寬度無效
 preview-image-bmp-compressed = 不支援壓縮的 BMP
 preview-image-palette-incomplete = 調色盤不完整
@@ -62,8 +62,8 @@ preview-markdown-code-wrap-on = 啟用自動換行
 preview-markdown-code-wrap-off = 停用自動換行
 preview-markdown-link-hint = { $key } 點選開啟
 preview-markdown-heading-not-found = 未在文件中找到此標題
-preview-markdown-toc-pin = 釘住標題列表
-preview-markdown-toc-unpin = 取消釘住標題列表
+preview-markdown-toc-pin = 釘住標題清單
+preview-markdown-toc-unpin = 取消釘住標題清單
 preview-markdown-link-file-not-found = 未找到連結指向的檔案
 preview-markdown-link-open-failed = 無法開啟連結：{ $error }
 preview-markdown-cache-folder-invalid = 快取目錄無效
@@ -72,7 +72,7 @@ preview-markdown-drop-restructures = 無法移到這裡：會改變文件的結�
 preview-markdown-insert-above = 在上方插入塊
 preview-markdown-insert-below = 在下方插入塊
 
-## Markdown 表格工具欄
+## Markdown 表格工具列
 
 preview-table-insert-row = 插入行
 preview-table-insert-column = 插入列
@@ -162,9 +162,9 @@ preview-slash-heading-3 = 三級標題
 preview-slash-heading-4 = 四級標題
 preview-slash-heading-5 = 五級標題
 preview-slash-heading-6 = 六級標題
-preview-slash-bullet = 無序列表
-preview-slash-ordered = 有序列表
-preview-slash-task = 任務列表
+preview-slash-bullet = 無序清單
+preview-slash-ordered = 有序清單
+preview-slash-task = 工作清單
 preview-slash-quote = 引用
 preview-slash-details = 摺疊塊
 preview-slash-code = 程式碼塊
@@ -185,7 +185,7 @@ preview-slash-gantt = 甘特圖
 preview-slash-contents = 目錄
 preview-slash-date = 今天的日期
 
-## 選中文字後的格式工具欄
+## 選中文字後的格式工具列
 
 preview-tool-bold = 粗體
 preview-tool-italic = 斜體
