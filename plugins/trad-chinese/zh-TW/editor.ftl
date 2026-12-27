@@ -112,8 +112,8 @@ editor-places-declarations = 宣告
 editor-places-type-definitions = 型別定義
 editor-places-usages = 用法
 editor-places-bookmarks = 書籤
-跳轉記錄
-尚無跳轉記錄
+cmd-jump-history = 跳轉記錄
+editor-jump-history-none = 尚無跳轉記錄
 
 ## 差異檢視。
 

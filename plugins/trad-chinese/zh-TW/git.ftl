@@ -474,11 +474,9 @@ git-abort-confirm-button = 中止{ $operation }
 git-rollback-confirm-one = 要回復「{ $name }」的變更嗎？
 git-rollback-confirm-many = 要回復 { $count } 個檔案的變更嗎？
 git-rollback-confirm-detail = 已追蹤的檔案將恢復為上次提交時的內容，未追蹤的檔案將移到{ common-trash }。
-已追蹤的檔案將恢復為上次提交時的內容，未追蹤的檔案將被刪除，且無法還原。
-git-rollback-confirm-detail-index = 會捨棄已追蹤檔案中未暫存的變更（保留已暫存的變更），並將未追蹤的檔案移至{ common-trash }。
-會捨棄已追蹤檔案中未暫存的變更（保留已暫存的變更），未追蹤的檔案將被刪除，且無法還原。
-將捨棄已勾選的變更（保留未勾選的變更）；未追蹤的檔案會移至{ common-trash }。
-會捨棄已勾選的變更（保留未勾選的變更）；未追蹤的檔案將被刪除，且無法還原。
+git-rollback-confirm-detail-remote = 已追蹤的檔案將恢復為上次提交時的內容，未追蹤的檔案將被刪除，且無法還原。
+git-rollback-confirm-detail-index = 將捨棄已勾選的變更（保留未勾選的變更）；未追蹤的檔案會移至{ common-trash }。
+git-rollback-confirm-detail-index-remote = 會捨棄已勾選的變更（保留未勾選的變更）；未追蹤的檔案將被刪除，且無法還原。
 git-rollback-confirm-button = 回復
 git-rollback-file-failed = 無法回復「{ $name }」：{ $error }
 git-rollback-done = 已回復 { $count } 個檔案

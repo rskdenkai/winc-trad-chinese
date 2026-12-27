@@ -16,7 +16,7 @@ cmd-open-link = 開啟連結
 cmd-find-references = 尋找引用
 cmd-go-back = 返回
 cmd-go-forward = 前進
-顯示跳轉記錄
+cmd-jump-history = 顯示跳轉記錄
 cmd-settings = 設定
 cmd-export-settings = 匯出設定…
 cmd-open-config = 開啟全域設定檔案
