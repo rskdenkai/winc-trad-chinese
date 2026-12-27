@@ -6,7 +6,7 @@ cmd-go-to-symbol = 轉到檔案中的符號…
 cmd-go-to-line = 轉到行…
 cmd-go-to-definition = 轉到定義
 cmd-go-to-definition-beside = 在側邊開啟定義
-cmd-go-to-implementation = 轉到實現
+cmd-go-to-implementation = 轉到實作
 cmd-go-to-supertypes = 轉到父級型別
 cmd-go-to-declaration = 轉到宣告
 cmd-switch-header-source = 切換標頭檔案/原始檔
@@ -14,9 +14,9 @@ cmd-go-to-related-file = 轉到相關檔案
 cmd-go-to-type-definition = 轉到型別定義
 cmd-open-link = 開啟連結
 cmd-find-references = 尋找引用
-cmd-go-back = 後退
+cmd-go-back = 返回
 cmd-go-forward = 前進
-cmd-jump-history = 顯示跳轉歷史
+顯示跳轉記錄
 cmd-settings = 設定
 cmd-export-settings = 匯出設定…
 cmd-open-config = 開啟全域設定檔案
@@ -36,11 +36,11 @@ cmd-open-folder = 開啟目錄…
 cmd-add-folder = 新增目錄到專案…
 cmd-save-project-as = 將專案另存為…
 cmd-open-project = 開啟專案…
-cmd-change-project-icon = 更改專案圖示…
-cmd-reset-project-icon = 重置專案圖示
+cmd-change-project-icon = 變更專案圖示…
+cmd-reset-project-icon = 重設專案圖示
 cmd-remote-connect = 遠端：連線到 SSH 主機…
 cmd-remote-disconnect = 遠端：斷開連線
-cmd-remote-forward-port = 遠端：轉發埠…
+cmd-remote-forward-port = 遠端：轉送連接埠…
 cmd-open-recent = 開啟最近的專案…
 cmd-open-recent-file = 開啟最近的檔案…
 cmd-open-wsl-folder = 開啟 WSL 目錄
@@ -51,7 +51,7 @@ cmd-save-all = 全部儲存
 cmd-close-tab = 關閉分頁
 cmd-close-other-tabs = 關閉其他分頁
 cmd-close-all-tabs = 關閉所有分頁
-cmd-toggle-pin-tab = 切換固定分頁
+cmd-toggle-pin-tab = 切換釘選分頁
 cmd-reopen-closed = 重新開啟關閉的分頁
 cmd-split-right = 向右拆分
 cmd-split-down = 向下拆分
@@ -64,17 +64,17 @@ cmd-unsplit = 合併全部窗格
 cmd-next-pane = 下一個窗格
 cmd-previous-pane = 上一個窗格
 cmd-toggle-expanded-pane = 切換展開目前窗格
-cmd-split-terminal = 拆分終端
-cmd-split-terminal-right = 向右拆分終端
-cmd-split-terminal-down = 向下拆分終端
-cmd-move-terminal-to-group = 終端：移到新分欄
-cmd-move-terminal-to-other-dock = 終端：移到另一側面板
-cmd-move-terminal-to-editor = 終端：移到編輯區
-cmd-new-editor-terminal = 終端：在編輯區新增
-cmd-new-ssh-terminal = 在 SSH 主機上新增終端…
-cmd-move-terminal-to-panel = 終端：移到面板
-cmd-next-terminal-pane = 終端中的下一個窗格
-cmd-previous-terminal-pane = 終端中的上一個窗格
+cmd-split-terminal = 拆分終端機
+cmd-split-terminal-right = 向右拆分終端機
+cmd-split-terminal-down = 向下拆分終端機
+cmd-move-terminal-to-group = 終端機：移到新分欄
+cmd-move-terminal-to-other-dock = 終端機：移到另一側面板
+cmd-move-terminal-to-editor = 終端機：移到編輯區
+cmd-new-editor-terminal = 終端機：在編輯區新增
+cmd-new-ssh-terminal = 在 SSH 主機上新增終端機…
+cmd-move-terminal-to-panel = 終端機：移到面板
+cmd-next-terminal-pane = 終端機中的下一個窗格
+cmd-previous-terminal-pane = 終端機中的上一個窗格
 cmd-next-tab = 下一個分頁
 cmd-previous-tab = 上一個分頁
 cmd-tab-1 = 轉到第 1 個分頁
@@ -98,12 +98,12 @@ cmd-copy-reference = 複製程式碼引用
 cmd-copy-absolute-reference = 複製程式碼引用（絕對路徑）
 cmd-copy-active-path = 複製目前檔案的路徑
 cmd-copy-key-path = 複製鍵路徑
-cmd-reveal-active-file-in-finder = 在Finder中顯示目前檔案
+cmd-reveal-active-file-in-finder = 在 Finder 中顯示目前檔案
 cmd-reveal-active-file-in-folder = 在目錄中顯示目前檔案
 cmd-reveal-active-file-in-tree = 在檔案樹中定位目前檔案
-cmd-open-in-terminal = 在外部終端中開啟
+cmd-open-in-terminal = 在外部終端機中開啟
 cmd-restart = 重新啟動
-cmd-quit = 退出
+cmd-quit = 結束
 cmd-undo = 復原
 cmd-redo = 重做
 cmd-cut = 剪下
@@ -111,12 +111,12 @@ cmd-copy = 複製
 cmd-paste = 貼上
 cmd-select-all = 全選
 cmd-toggle-comment = 切換行註解
-cmd-toggle-block-comment = 切換塊註解
+cmd-toggle-block-comment = 切換區塊註解
 cmd-markdown-bold = Markdown：切換粗體
 cmd-markdown-italic = Markdown：切換斜體
 cmd-markdown-code = Markdown：切換行內程式碼
 cmd-markdown-strikethrough = Markdown：切換刪除線
-cmd-markdown-highlight = Markdown：切換高亮
+cmd-markdown-highlight = Markdown：切換醒目提示
 cmd-markdown-heading-1 = Markdown：一級標題
 cmd-markdown-heading-2 = Markdown：二級標題
 cmd-markdown-heading-3 = Markdown：三級標題
@@ -160,8 +160,8 @@ cmd-insert-line-break = 插入換行，游標不動
 cmd-insert-line-below = 在下方插入行
 cmd-insert-line-above = 在上方插入行
 cmd-scroll-to-center = 游標所在行滾到中間
-cmd-scroll-line-up = 向上滾動一行
-cmd-scroll-line-down = 向下滾動一行
+cmd-scroll-line-up = 向上捲動一行
+cmd-scroll-line-down = 向下捲動一行
 cmd-indent-lines = 增加縮排
 cmd-outdent-lines = 減少縮排
 cmd-move-lines-up = 向上移動行
@@ -175,9 +175,9 @@ cmd-shrink-selection = 縮小選區
 cmd-select-line = 選取整行
 cmd-add-cursor-above = 在上方新增游標
 cmd-add-cursor-below = 在下方新增游標
-cmd-add-next-occurrence = 將選擇新增到下一個相符項目
-cmd-skip-to-next-occurrence = 將上次選擇移動到下一個相符項目
-cmd-select-all-occurrences = 選擇所有相符項目
+cmd-add-next-occurrence = 將選取範圍加到下一個相符項目
+cmd-skip-to-next-occurrence = 將上一個選取範圍移到下一個相符項目
+cmd-select-all-occurrences = 選取所有相符項目
 cmd-remove-secondary-cursors = 只保留主游標
 cmd-add-cursors-to-line-ends = 在行尾新增游標
 cmd-cursor-undo = 復原游標操作
@@ -191,42 +191,42 @@ cmd-transform-to-uppercase = 轉換為大寫
 cmd-transform-to-lowercase = 轉換為小寫
 cmd-transform-toggle-case = 切換大小寫
 cmd-transform-to-titlecase = 轉換為詞首字母大寫
-cmd-sort-lines-ascending = 按升序排列行
-cmd-sort-lines-descending = 按降序排列行
+cmd-sort-lines-ascending = 依升冪排序行
+cmd-sort-lines-descending = 依降冪排序行
 cmd-remove-duplicate-lines = 刪除重複行
 cmd-remove-blank-lines = 刪除空行
-cmd-trim-trailing-whitespace = 裁剪尾隨空格
-cmd-unescape-unicode = Unicode 轉義轉為字元
-cmd-escape-unicode = 字元轉為 Unicode 轉義
+cmd-trim-trailing-whitespace = 修剪行尾空白
+cmd-unescape-unicode = Unicode 逸出轉為字元
+cmd-escape-unicode = 字元轉為 Unicode 逸出
 cmd-pretty-print-json = 美化 JSON
 cmd-minify-json = 壓縮 JSON
 cmd-indent-using-spaces = 使用空格縮排
-cmd-indent-using-tabs = 使用製表符縮排
+cmd-indent-using-tabs = 使用定位鍵縮排
 cmd-convert-indentation-to-spaces = 將縮排轉換為空格
-cmd-convert-indentation-to-tabs = 將縮排轉換為製表符
-cmd-detect-indentation = 從內容中檢測縮排方式
-cmd-change-end-of-line = 更改行尾序列
-cmd-change-language-mode = 更改檔案的語言…
+cmd-convert-indentation-to-tabs = 將縮排轉換為定位鍵
+cmd-detect-indentation = 從內容偵測縮排方式
+cmd-change-end-of-line = 變更行尾序列
+cmd-change-language-mode = 變更檔案語言…
 cmd-fold = 摺疊
 cmd-unfold = 展開
 cmd-toggle-fold = 切換摺疊
-cmd-fold-recursively = 以遞迴方式摺疊
-cmd-unfold-recursively = 以遞迴方式展開
+cmd-fold-recursively = 遞迴摺疊
+cmd-unfold-recursively = 遞迴展開
 cmd-fold-all = 全部摺疊
 cmd-unfold-all = 全部展開
-cmd-fold-level-1 = 摺疊級別 1
-cmd-fold-level-2 = 摺疊級別 2
-cmd-fold-level-3 = 摺疊級別 3
-cmd-fold-level-4 = 摺疊級別 4
-cmd-fold-level-5 = 摺疊級別 5
-cmd-fold-level-6 = 摺疊級別 6
-cmd-fold-level-7 = 摺疊級別 7
+cmd-fold-level-1 = 摺疊層級 1
+cmd-fold-level-2 = 摺疊層級 2
+cmd-fold-level-3 = 摺疊層級 3
+cmd-fold-level-4 = 摺疊層級 4
+cmd-fold-level-5 = 摺疊層級 5
+cmd-fold-level-6 = 摺疊層級 6
+cmd-fold-level-7 = 摺疊層級 7
 cmd-toggle-bookmark = 切換書籤
 cmd-next-bookmark = 下一個書籤
 cmd-previous-bookmark = 上一個書籤
 cmd-list-bookmarks = 列出書籤
 cmd-clear-bookmarks = 清除所有書籤
-cmd-format = 格式化文件
+cmd-format = 格式化檔案
 cmd-format-selection = 格式化所選內容
 cmd-fix = 修復問題
 cmd-compare-with-clipboard = 與剪貼簿比較
@@ -234,16 +234,16 @@ cmd-compare-with-saved = 與已儲存的版本比較
 cmd-find = 尋找
 cmd-replace = 取代
 cmd-find-next = 尋找下一個
-cmd-highlight-word = 切換關鍵詞高亮
-cmd-clear-word-highlights = 清除關鍵詞高亮
+cmd-highlight-word = 切換關鍵字醒目提示
+cmd-clear-word-highlights = 清除關鍵字醒目提示
 cmd-find-previous = 尋找上一個
 cmd-replace-one = 取代此處
 cmd-replace-all = 全部取代
-cmd-select-all-matches = 選擇所有尋找結果
+cmd-select-all-matches = 選取所有尋找結果
 cmd-toggle-case = 區分大小寫
-cmd-toggle-word = 全字匹配
-cmd-toggle-regex = 使用正規表示式
-cmd-filter-lines = 只顯示匹配的行
+cmd-toggle-word = 全字相符
+cmd-toggle-regex = 使用規則運算式
+cmd-filter-lines = 只顯示相符的行
 cmd-find-in-files = 在檔案中尋找
 cmd-replace-in-files = 在檔案中取代
 cmd-open-search-dialog = 在檔案中尋找（對話方塊）
@@ -269,20 +269,20 @@ cmd-reset-font-size = 還原字號
 cmd-zoom-in = 放大介面
 cmd-zoom-out = 縮小介面
 cmd-reset-zoom = 還原介面縮放
-cmd-toggle-full-screen = 切換全屏
+cmd-toggle-full-screen = 切換全螢幕
 cmd-toggle-always-on-top = 切換視窗置頂
 window-always-on-top-on = 視窗已置頂
 window-always-on-top-off = 已取消視窗置頂
 cmd-theme-auto = 主題：跟隨系統
 cmd-theme-light = 主題：淺色
 cmd-theme-dark = 主題：深色
-cmd-toggle-sticky-scroll = 切換黏滯滾動
+cmd-toggle-sticky-scroll = 切換黏滯捲動
 cmd-toggle-vim-mode = 切換 Vim 模式
 cmd-toggle-word-wrap = 切換自動換行
 cmd-toggle-minimap = 切換縮圖
 cmd-toggle-line-numbers = 顯示或隱藏行號
 cmd-toggle-status-bar = 顯示或隱藏狀態列
-cmd-toggle-whitespace = 切換顯示空白符
+cmd-toggle-whitespace = 切換顯示空白字元
 cmd-lsp-start = 啟動語言伺服器
 cmd-lsp-stop = 停止語言伺服器
 cmd-lsp-restart = 重新啟動語言伺服器
@@ -292,8 +292,8 @@ cmd-lsp-hover = 顯示語言伺服器說明
 cmd-lsp-complete = 觸發語言伺服器補全
 cmd-lsp-code-actions = 顯示程式碼操作
 cmd-lsp-rename = 重新命名符號
-cmd-next-difference = 下一處更改
-cmd-previous-difference = 上一處更改
+cmd-next-difference = 下一處變更
+cmd-previous-difference = 上一處變更
 cmd-diff-copy-to-left = 複製到左側
 cmd-diff-copy-to-right = 複製到右側
 cmd-next-diff-file = 下一個檔案
@@ -301,11 +301,11 @@ cmd-previous-diff-file = 上一個檔案
 cmd-toggle-diff-layout = 切換差異單欄檢視
 cmd-git-show-changes = Git：顯示差異
 cmd-diff-open-source = 差異：轉到原始檔
-cmd-git-show-all-changes = Git：顯示未提交的更改
+cmd-git-show-all-changes = Git：顯示未提交的變更
 cmd-git-toggle-combined-diff = Git：切換合併差異檢視
-cmd-changes-show-diff = Git：顯示選中檔案的差異
-cmd-changes-open-source = Git：開啟選中的檔案
-cmd-changes-rollback = Git：回滾選中的檔案
+cmd-changes-show-diff = Git：顯示所選檔案的差異
+cmd-changes-open-source = Git：開啟所選檔案
+cmd-changes-rollback = Git：還原所選檔案
 cmd-git-show-log = Git：顯示記錄
 cmd-git-go-to-revision = Git：轉到提交號、分支或標籤…
 cmd-git-reword-commit = Git：編輯提交說明…
@@ -313,8 +313,8 @@ cmd-git-go-to-child-commit = Git：轉到子提交
 cmd-git-go-to-parent-commit = Git：轉到父提交
 cmd-git-refresh-log = Git：重新整理記錄
 cmd-git-show-output = Git：顯示輸出
-cmd-git-generate-commit-message = Git：生成提交訊息
-cmd-git-clone = Git：克隆儲存庫…
+cmd-git-generate-commit-message = Git：產生提交訊息
+cmd-git-clone = Git：複製儲存庫…
 cmd-git-init = Git：初始化儲存庫
 cmd-git-switch-repository = Git：切換儲存庫
 cmd-git-add-repository = Git：新增儲存庫…
@@ -326,13 +326,13 @@ cmd-git-merge-branch = Git：合併分支…
 cmd-git-fetch = Git：擷取
 cmd-git-pull = Git：拉取
 cmd-git-pull-rebase = Git：拉取並變基
-cmd-git-pull-from = Git：拉取自…
+cmd-git-pull-from = Git：從…拉取
 cmd-git-push = Git：推送
 cmd-git-push-to = Git：推送到…
 cmd-git-sync = Git：同步
-cmd-git-stash = Git：儲藏更改…
-cmd-git-stage-all = Git：暫存全部更改
-cmd-git-unstage-all = Git：取消暫存全部更改
+cmd-git-stash = Git：貯藏變更…
+cmd-git-stage-all = Git：暫存全部變更
+cmd-git-unstage-all = Git：取消暫存全部變更
 cmd-git-stage-file = Git：暫存目前檔案
 cmd-git-file-history = Git：顯示目前檔案的歷史
 cmd-git-compare-with-branch = Git：與分支比較…
@@ -341,11 +341,11 @@ cmd-git-selection-history = Git：顯示所選程式碼的歷史
 cmd-git-blame = Git：逐行追溯
 cmd-show-commit = Git：提交…
 cmd-git-focus-changes = Git：聚焦改動清單
-cmd-git-revert-change = Git：回滾游標處的更改
-cmd-toggle-terminal = 聚焦或隱藏終端
-cmd-toggle-terminal-panel = 終端：顯示或隱藏面板
-cmd-toggle-other-terminal-panel = 終端：展開或收起另一側面板
-cmd-enable-terminal = 終端：啟用內建終端
+cmd-git-revert-change = Git：還原游標處的變更
+cmd-toggle-terminal = 聚焦或隱藏終端機
+cmd-toggle-terminal-panel = 終端機：顯示或隱藏面板
+cmd-toggle-other-terminal-panel = 終端機：展開或收起另一側面板
+cmd-enable-terminal = 終端機：啟用內建終端機
 cmd-run-configuration = 執行目前設定
 cmd-run-current-file = 執行目前檔案
 cmd-select-python-interpreter = 選擇 Python 直譯器
@@ -355,49 +355,49 @@ cmd-start-debugging = 開始或繼續除錯
 cmd-stop-debugging = 停止除錯
 cmd-restart-debugging = 重新開始除錯
 cmd-pause-debugging = 暫停除錯
-cmd-step-over = 單步跳過
+cmd-step-over = 單步略過
 cmd-step-into = 單步進入
 cmd-step-out = 單步跳出
 cmd-toggle-breakpoint = 切換斷點
 cmd-show-debug-panel = 顯示除錯面板
 cmd-send-http-request = 傳送請求
-cmd-clear-terminal = 終端：清除
-cmd-terminal-copy = 終端：複製
-cmd-terminal-paste = 終端：貼上
-cmd-new-terminal = 新增終端
-cmd-close-terminal = 終端：關閉分頁
-cmd-next-terminal = 終端：下一個分頁
-cmd-previous-terminal = 終端：上一個分頁
-cmd-terminal-1 = 終端：聚焦第 1 個分頁
-cmd-terminal-2 = 終端：聚焦第 2 個分頁
-cmd-terminal-3 = 終端：聚焦第 3 個分頁
-cmd-terminal-4 = 終端：聚焦第 4 個分頁
-cmd-terminal-5 = 終端：聚焦第 5 個分頁
-cmd-terminal-6 = 終端：聚焦第 6 個分頁
-cmd-terminal-7 = 終端：聚焦第 7 個分頁
-cmd-terminal-8 = 終端：聚焦第 8 個分頁
-cmd-terminal-9 = 終端：聚焦第 9 個分頁
-cmd-find-in-terminal = 終端：尋找
-cmd-toggle-terminal-position = 終端：切換面板位置
+cmd-clear-terminal = 終端機：清除
+cmd-terminal-copy = 終端機：複製
+cmd-terminal-paste = 終端機：貼上
+cmd-new-terminal = 新增終端機
+cmd-close-terminal = 終端機：關閉分頁
+cmd-next-terminal = 終端機：下一個分頁
+cmd-previous-terminal = 終端機：上一個分頁
+cmd-terminal-1 = 終端機：聚焦第 1 個分頁
+cmd-terminal-2 = 終端機：聚焦第 2 個分頁
+cmd-terminal-3 = 終端機：聚焦第 3 個分頁
+cmd-terminal-4 = 終端機：聚焦第 4 個分頁
+cmd-terminal-5 = 終端機：聚焦第 5 個分頁
+cmd-terminal-6 = 終端機：聚焦第 6 個分頁
+cmd-terminal-7 = 終端機：聚焦第 7 個分頁
+cmd-terminal-8 = 終端機：聚焦第 8 個分頁
+cmd-terminal-9 = 終端機：聚焦第 9 個分頁
+cmd-find-in-terminal = 終端機：尋找
+cmd-toggle-terminal-position = 終端機：切換面板位置
 cmd-install-shell-command = Shell 命令：安裝 winc 命令
 cmd-uninstall-shell-command = Shell 命令：解除安裝 winc 命令
 shell-command-installed = 已安裝 winc 命令：{ $path }
-shell-command-installed-hint = 已安裝 winc 命令：{ $path }。終端找不到該命令時，請將 { $dir } 加入 PATH。
+shell-command-installed-hint = 已安裝 winc 命令：{ $path }。終端機找不到該命令時，請將 { $dir } 加入 PATH。
 shell-command-uninstalled = 已解除安裝 winc 命令
 shell-command-not-installed = 尚未安裝 winc 命令
-shell-command-occupied = { $path } 已被其他程式佔用，未做修改
+shell-command-occupied = { $path } 已被其他程式佔用，未修改
 shell-command-failed = 無法修改 { $path }：{ $error }
-cmd-maximize-terminal = 終端：最大化面板
-cmd-scroll-terminal-top = 終端：滾動到頂部
-cmd-scroll-terminal-bottom = 終端：滾動到底部
-cmd-rename-terminal = 終端：重新命名
-cmd-previous-command = 終端：上一條命令
-cmd-next-command = 終端：下一條命令
-cmd-fold-output = 終端：摺疊命令的輸出
-cmd-unfold-output = 終端：展開命令的輸出
-cmd-next-error = 終端：下一處錯誤
-cmd-previous-error = 終端：上一處錯誤
-cmd-send-to-terminal = 終端：執行選中的程式碼
+cmd-maximize-terminal = 終端機：最大化面板
+cmd-scroll-terminal-top = 終端機：捲動到頂部
+cmd-scroll-terminal-bottom = 終端機：捲動到底部
+cmd-rename-terminal = 終端機：重新命名
+cmd-previous-command = 終端機：上一條命令
+cmd-next-command = 終端機：下一條命令
+cmd-fold-output = 終端機：摺疊命令的輸出
+cmd-unfold-output = 終端機：展開命令的輸出
+cmd-next-error = 終端機：下一處錯誤
+cmd-previous-error = 終端機：上一處錯誤
+cmd-send-to-terminal = 終端機：執行選取的程式碼
 cmd-toggle-read-only-all = 切換全部唯讀
 cmd-toggle-read-only = 切換唯讀
 cmd-toggle-preview = 切換預覽
@@ -411,12 +411,12 @@ cmd-preview-builtin = Winc 內建預覽
 
 ## 執行命令時的提示
 
-cmd-no-selected-file = 未選中檔案
+cmd-no-selected-file = 未選取檔案
 cmd-no-file-for-tab = 目前分頁未關聯檔案
-cmd-no-local-file-to-reveal = 沒有可在檔案管理器中顯示的本機檔案
-cmd-reveal-select-one-file = 請選擇一個要在檔案管理器中顯示的條目
-cmd-no-selection = 未選中任何內容
-cmd-chord-unassigned = { $keys } 未分配任何命令
+cmd-no-local-file-to-reveal = 沒有可在檔案管理員中顯示的本機檔案
+cmd-reveal-select-one-file = 請選擇一個要在檔案管理員中顯示的項目
+cmd-no-selection = 未選取任何內容
+cmd-chord-unassigned = { $keys } 未指派任何命令
 cmd-chord-pending = 已按下 { $key }，請按第二個鍵…
 cmd-one-off-no-new-window = 臨時視窗無法新增視窗
 
@@ -425,92 +425,113 @@ cmd-one-off-no-new-window = 臨時視窗無法新增視窗
 cmd-cli-usage =
     用法：winc [選項] [檔案或目錄 ...]
 
-      winc                  恢復上次開啟的目錄
+      winc                  還原上次開啟的目錄
       winc .                開啟目前目錄
       winc 檔案:行[:列]     開啟檔案並轉到指定行，也可寫範圍（檔案:10-20）
       winc 檔案 行 [列]     跳到指定行和列，數字與已有檔案或目錄同名時按路徑開啟
       winc 新檔案           開啟尚不存在的檔案，儲存時建立
       winc ssh://主機/目錄 [ssh://主機/檔案:行[:列]]
-                            開啟遠端主機上的目錄和其中的檔案（需要啟用遠端模組）
+                            開啟遠端主機上的目錄和其中的檔案（需要遠端模組）
       winc -                讀取標準輸入（例如 cargo build 2>&1 | winc -）
-      winc plugin new [--code] 外掛標識 [-o 目錄]
-                            建立含範例命令、外掛工具列按鈕和翻譯的外掛目錄（預設以標識命名）。加上 --code 則建立程式碼外掛：頁面由 Python 指令碼繪製，含標籤列按鈕、選項和鍵盤動作
+      winc plugin new [--code] 擴充套件識別碼 [-o 目錄]
+                            建立含範例命令、工具列按鈕與翻譯的擴充套件目錄（預設以識別碼命名）。加上 --code 則建立程式碼擴充套件：由 Python 指令碼繪製的頁面，含分頁列按鈕、選項與鍵盤動作
       winc plugin check [目錄]
-                            檢查外掛目錄（預設為目前目錄）並列出問題
+                            檢查擴充套件目錄（預設為目前目錄）並列出問題
       winc plugin pack [目錄] [-o 檔案.zip]
-                            檢查外掛目錄並打包為 Winc 可以安裝的壓縮包（預設為「標識-版本.zip」）
+                            檢查擴充套件目錄並打包為 Winc 可安裝的壓縮檔（預設為「識別碼-版本.zip」）
       winc plugin import-vscode 擴充套件目錄 [-o 目錄]
-                            將 VS Code 擴充套件的程式碼片段、語言和配色主題轉換為新的外掛目錄（預設為「釋出者.名稱-winc」）
+                            將 VS Code 擴充套件的程式碼片段、語言與色彩主題轉換為新的擴充套件目錄（預設為「發行者.名稱-winc」）
       -g, --goto 檔案:行[:列]
                             與直接寫「檔案:行[:列]」相同，供以此寫法呼叫編輯器的工具使用
       -d, --diff 檔案1 檔案2
-                            並排比較兩個檔案，可多次給出（例如 git difftool：winc -w -d "$LOCAL" "$REMOTE"）
+                            並排比較兩個檔案，可多次使用（例如 git difftool：winc -w -d "$LOCAL" "$REMOTE"）
       -m, --merge 目前 對方 共同祖先 結果
                             三路合併，在結果檔案中解決衝突（例如 git mergetool：winc -w -m "$LOCAL" "$REMOTE" "$BASE" "$MERGED"）
       -a, --add             將目錄新增到目前視窗的專案中（例如 winc -a .）
-      -w, --wait            檔案的分頁全部關閉後再退出（例如 git config core.editor "winc -w"）
-      -n, --new-instance    不重複使用正在執行的 Winc，啟動新處理程序（例如在 Winc 的終端中執行開發版本）
+      -w, --wait            所有檔案分頁關閉後再結束（例如 git config core.editor "winc -w"）
+      -n, --new-instance    不交給正在執行的 Winc，啟動獨立處理程序（例如在 Winc 終端機中執行開發版本）
       -h, --help            顯示說明
       -v, --version         顯示版本號
 cmd-cli-unknown-option = 無法辨識的選項「{ $flag }」
-cmd-cli-bad-link = 無法開啟連結「{ $link }」：應為 winc://file/ 加絕對路徑
-cmd-cli-bad-ssh = 無法開啟「{ $link }」：應為 ssh://[使用者@]主機[:埠]/絕對路徑
-cmd-cli-ssh-mixed = ssh:// 引數必須指向同一台主機，且不能與本機路徑一起使用
-cmd-cli-ssh-one-off = --wait 和 - 不能用於 ssh:// 引數
+cmd-cli-bad-link = 無法開啟連結「{ $link }」：應為 winc://file/ 加上絕對路徑
+cmd-cli-bad-ssh = 無法開啟「{ $link }」：應為 ssh://[使用者@]主機[:連接埠]/絕對路徑
+cmd-cli-ssh-mixed = ssh:// 引數必須指向同一台主機，且不能與本機路徑混用
+cmd-cli-ssh-one-off = --wait 與 - 不能用於 ssh:// 引數
 cmd-cli-ssh-folders = ssh:// 引數中只能有一個目錄，其餘應為其中的檔案
 cmd-cli-add-needs-folder = --add 需要指定目錄
-cmd-cli-add-conflicting-option = --wait、--diff、--merge 和 - 不能與 --add 一起使用
-cmd-cli-add-not-folder = 「{ $path }」不是已有的本機目錄，--add 只能新增目錄
+cmd-cli-add-conflicting-option = --wait、--diff、--merge 與 - 不能與 --add 一起使用
+cmd-cli-add-not-folder = 「{ $path }」不是既有的本機目錄；--add 只能新增目錄
 cmd-cli-wait-needs-file = --wait 需要指定檔案
 cmd-cli-diff-needs-files = --diff 需要指定兩個檔案
-cmd-cli-diff-not-file = 「{ $path }」不存在或不是檔案，--diff 只能比較已有的檔案
-cmd-cli-merge-needs-files = --merge 需要依次指定目前、對方、共同祖先和結果四個檔案
-cmd-cli-merge-not-file = 「{ $path }」不存在或不是檔案，--merge 只能合併已有的檔案
+cmd-cli-diff-not-file = 「{ $path }」不存在或不是檔案；--diff 只能比較既有的檔案
+cmd-cli-merge-needs-files = --merge 需要依序指定目前、對方、共同祖先與結果四個檔案
+cmd-cli-merge-not-file = 「{ $path }」不存在或不是檔案；--merge 只能合併既有的檔案
 cmd-cli-wsl-needs-name = --wsl 需要指定發行版名稱
 cmd-cli-wait-needs-openable-file = --wait 需要至少一個可開啟的檔案
-cmd-cli-wait-folder = 「{ $path }」是目錄，--wait 只能開啟檔案
+cmd-cli-wait-folder = 「{ $path }」是目錄；--wait 只能開啟檔案
 cmd-cli-open-failed = 無法開啟「{ $path }」：{ $error }
 cmd-cli-no-such-folder = 目錄不存在
 cmd-cli-event-loop-failed = 無法建立事件迴圈：{ $error }
 cmd-cli-plugin-needs-command = winc plugin 需要指定命令：new、check、pack 或 import-vscode
-cmd-cli-plugin-unknown-command = 無法辨識的外掛命令「{ $command }」，應為 new、check、pack 或 import-vscode
-cmd-cli-plugin-extra-argument = 多餘的引數「{ $arg }」，只能指定一個外掛目錄
+cmd-cli-plugin-unknown-command = 無法辨識的擴充套件命令「{ $command }」，應為 new、check、pack 或 import-vscode
+cmd-cli-plugin-extra-argument = 多餘的引數「{ $arg }」，只能指定一個擴充套件目錄
 cmd-cli-plugin-output-needs-file = -o 需要指定檔名
 cmd-cli-plugin-not-folder = 不是目錄
-cmd-cli-plugin-unreadable = 無法讀取外掛目錄「{ $path }」：{ $error }
+cmd-cli-plugin-unreadable = 無法讀取擴充套件目錄「{ $path }」：{ $error }
 cmd-cli-plugin-error = 錯誤
 cmd-cli-plugin-warning = 警告
-cmd-cli-plugin-summary = { $errors } 個錯誤，{ $warnings } 個警告
-cmd-cli-plugin-pack-stopped = 外掛存在錯誤，未打包
-cmd-cli-plugin-pack-several = 此目錄包含多個外掛，請分別打包每個外掛目錄
+cmd-cli-plugin-summary =
+    { $errors ->
+        [one] 1 個錯誤
+       *[other] { $errors } 個錯誤
+    }，{ $warnings ->
+        [one] 1 個警告
+       *[other] { $warnings } 個警告
+    }
+cmd-cli-plugin-pack-stopped = 擴充套件有錯誤，未打包
+cmd-cli-plugin-pack-several = 此目錄包含多個擴充套件，請分別打包每個擴充套件目錄
 cmd-cli-plugin-checking = 檢查 { $path }
-cmd-cli-plugin-entry-uncertain = main.command 中的選項使 Winc 無法確定指令碼入口。如果外掛需要「{ $file }」，請在 main.files 中列出該檔案。
-cmd-cli-plugin-entry-file = 「{ $file }」必須是外掛目錄內的普通檔案。請在 main.command 中寫明指令碼路徑，在 main.files 中列出依賴檔案。
-cmd-cli-plugin-pack-unpackable = 無法打包「{ $file }」：以點號開頭的檔案、符號連結和外掛目錄之外的檔案不會打包
+cmd-cli-plugin-entry-uncertain = main.command 中的選項使 Winc 無法確定指令碼入口。如果擴充套件需要「{ $file }」，請在 main.files 中列出該檔案。
+cmd-cli-plugin-entry-file = 「{ $file }」必須是擴充套件目錄內的一般檔案。請在 main.command 中寫明指令碼路徑，在 main.files 中列出相依檔案。
+cmd-cli-plugin-pack-unpackable = 無法打包「{ $file }」：以點號開頭的檔案、符號連結與擴充套件目錄之外的檔案不會打包
 cmd-cli-plugin-pack-case = 「{ $file }」與「{ $other }」僅大小寫不同，安裝時會被拒絕
-cmd-cli-plugin-pack-too-large = 外掛過大，無法打包為壓縮包
-cmd-cli-plugin-overview-not-file = 不是普通檔案
+cmd-cli-plugin-pack-too-large = 擴充套件過大，無法打包為壓縮檔
+cmd-cli-plugin-overview-not-file = 不是一般檔案
 cmd-cli-plugin-overview-too-large = 超過 64 KiB
 cmd-cli-plugin-overview-not-utf8 = 不是有效的 UTF-8 文字
 cmd-cli-plugin-write-failed = 無法寫入「{ $path }」：{ $error }
-cmd-cli-plugin-packed = 已將 { $count } 個檔案打包到 { $path }
-cmd-cli-plugin-new-needs-id = new 需要指定外掛標識，例如 acme.tools
-cmd-cli-plugin-new-invalid-id = 外掛標識「{ $id }」無效：只能使用小寫字母、數字、「.」「-」和「_」，不能以「.」結尾，也不能以 con、aux、com1 等 Windows 裝置名開頭
-cmd-cli-plugin-new-extra-argument = 多餘的引數「{ $arg }」，new 只接受一個外掛標識
-cmd-cli-plugin-new-created = 已建立 { $path }。在 Winc 中選擇「設定 → 外掛 → 安裝外掛 → 載入開發外掛」以載入它。
+cmd-cli-plugin-packed =
+    { $count ->
+        [one] 已將 1 個檔案打包到 { $path }
+       *[other] 已將 { $count } 個檔案打包到 { $path }
+    }
+cmd-cli-plugin-new-needs-id = new 需要指定擴充套件識別碼，例如 acme.tools
+cmd-cli-plugin-new-invalid-id = 擴充套件識別碼「{ $id }」無效：只能使用小寫字母、數字、「.」、「-」與「_」，不能以「.」結尾，也不能以 con、aux、com1 等 Windows 裝置名稱開頭
+cmd-cli-plugin-new-extra-argument = 多餘的引數「{ $arg }」，new 只接受一個擴充套件識別碼
+cmd-cli-plugin-new-created = 已建立 { $path }。在 Winc 中透過「設定 → 擴充套件 → 安裝擴充套件 → 載入開發擴充套件」載入。
 cmd-cli-plugin-import-needs-folder = import-vscode 需要指定 VS Code 擴充套件目錄
 cmd-cli-plugin-import-unreadable = 無法讀取擴充套件目錄「{ $path }」：{ $error }
 cmd-cli-plugin-import-no-manifest = package.json 不是 JSON 物件
 cmd-cli-plugin-import-outside = 不是擴充套件目錄中的檔案
 cmd-cli-plugin-import-too-large = 超過 { $limit } MiB
 cmd-cli-plugin-import-occupied = 輸出目錄「{ $path }」不為空
-cmd-cli-plugin-import-file-skipped = 已跳過 { $file }：{ $error }
-cmd-cli-plugin-import-snippet-syntax = 已跳過 { $file } 中的程式碼片段「{ $name }」：使用了 Winc 不支援的片段語法
-cmd-cli-plugin-import-snippet-fields = 已跳過 { $file } 中的程式碼片段「{ $name }」：字首或正文缺失或無效
-cmd-cli-plugin-import-language = 已跳過 { $file }：語言「{ $language }」既不是內建語言，也不是擴充套件定義的語言
-cmd-cli-plugin-import-extension = 已跳過語言「{ $language }」的副檔名「{ $extension }」：Winc 只匹配單段副檔名
+cmd-cli-plugin-import-file-skipped = 已略過 { $file }：{ $error }
+cmd-cli-plugin-import-snippet-syntax = 已略過 { $file } 中的程式碼片段「{ $name }」：使用了 Winc 不支援的片段語法
+cmd-cli-plugin-import-snippet-fields = 已略過 { $file } 中的程式碼片段「{ $name }」：前置詞或內容缺失或無效
+cmd-cli-plugin-import-language = 已略過 { $file }：語言「{ $language }」既不是內建語言，也不是擴充套件定義的語言
+cmd-cli-plugin-import-extension = 已略過語言「{ $language }」的副檔名「{ $extension }」：Winc 只符合單段副檔名
 cmd-cli-plugin-import-not-converted = 未轉換：{ $items }
-cmd-cli-plugin-import-converted = 已寫入 { $path }：{ $snippets } 個程式碼片段、{ $languages } 個語言條目、{ $themes } 個主題
+cmd-cli-plugin-import-converted =
+    已寫入 { $path }，包含 { $snippets ->
+        [one] 1 個程式碼片段
+       *[other] { $snippets } 個程式碼片段
+    }、{ $languages ->
+        [one] 1 個語言條目
+       *[other] { $languages } 個語言條目
+    }與 { $themes ->
+        [one] 1 個主題
+       *[other] { $themes } 個主題
+    }
 
 ## 「快速鍵」頁：命令的生效範圍和分組
 
@@ -520,10 +541,10 @@ cmd-when-editor-or-find = 編輯區、尋找列
 cmd-when-replace-input = 取代框
 cmd-when-panel = 搜尋檢視
 cmd-when-tree = 檔案樹
-cmd-when-changes = 更改清單
+cmd-when-changes = 變更清單
 cmd-when-keys-page = 快速鍵搜尋
 cmd-when-not-editor = 非編輯區
-cmd-when-terminal = 終端
+cmd-when-terminal = 終端機
 cmd-when-vim = Vim 模式下由 Vim 處理
 cmd-group-general = 常用
 cmd-group-file = 檔案
@@ -531,13 +552,13 @@ cmd-group-edit = 編輯
 cmd-group-find = 尋找
 cmd-group-tree = 檔案樹
 cmd-group-view = 檢視
-cmd-group-plugins = 外掛
+cmd-group-plugins = 擴充套件
 
-cmd-clear-recent = 清空最近清單
+cmd-clear-recent = 清除最近清單
 
 cmd-insert-snippet = 插入程式碼片段…
-cmd-new-plugin = 外掛：建立外掛…
-cmd-new-code-plugin = 外掛：新增程式碼外掛…
+cmd-new-plugin = 擴充套件：新增擴充套件…
+cmd-new-code-plugin = 擴充套件：新增程式碼擴充套件…
 cmd-edit-snippets = 編輯程式碼片段
 cmd-edit-project-snippets = 編輯專案程式碼片段
 completion-kind-snippet = 程式碼片段

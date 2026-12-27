@@ -79,33 +79,35 @@ format-save-step-failed = 未{ $task ->
         [fix] 修復
        *[other] 格式化
     }：{ $error }
+format-organize-note = 使用 { $tool } 整理了 import（{ $count } 行）
+format-organize-failed = 整理 import 失敗：{ $error }
 format-saved-with-notes = 已儲存 { $name }，{ $notes }
 format-note-separator = ，
-format-clean = 格式正確，無需更改
-format-clean-selection = 所選內容格式正確，無需更改
-format-clean-named = 「{ $name }」格式正確，無需更改
+format-clean = 格式正確，無需變更
+format-clean-selection = 所選內容格式正確，無需變更
+format-clean-named = 「{ $name }」格式正確，無需變更
 format-fix-clean = 無需修復
 format-fix-clean-named = 「{ $name }」無需修復
 format-modified-during = 檔案在{ $task ->
         [fix] 修復
        *[other] 格式化
-    }期間被修改，未應用結果
+    }期間被修改，未套用結果
 format-modified-during-named = 「{ $name }」在{ $task ->
         [fix] 修復
        *[other] 格式化
-    }期間被修改，未應用結果
+    }期間被修改，未套用結果
 format-applied = 已使用 { $tool } { $task ->
         [fix] 修復
        *[other] 格式化
-    }，更改了 { $count } 行
+    }，變更了 { $count } 行
 format-applied-selection = 已使用 { $tool } { $task ->
         [fix] 修復
        *[other] 格式化
-    }所選內容，更改了 { $count } 行
+    }所選內容，變更了 { $count } 行
 format-applied-named = 已使用 { $tool } { $task ->
         [fix] 修復
        *[other] 格式化
-    }「{ $name }」，更改了 { $count } 行
+    }「{ $name }」，變更了 { $count } 行
 format-failed = 無法{ $task ->
         [fix] 修復
        *[other] 格式化
@@ -127,7 +129,7 @@ format-tool-turned-off = 已在設定中停用 { $language } 的{ $task ->
         [fix] 修復
        *[other] 格式化
     }
-format-command-empty = 命令為空
+format-command-empty = 命令空白
 format-command-winc-dir-remote = { "{winc-dir}" } 僅適用於在本機執行的工具
 format-command-winc-dir-failed = 無法確定 Winc 所在的目錄
 format-command-unclosed-single-quote = 命令中的單引號未閉合
@@ -139,18 +141,19 @@ format-preset-tool-not-found = 專案使用 { $preset }（{ $reason }），但�
 format-no-permission = 「{ $tool }」無執行權限
 format-spawn-failed = 「{ $tool }」啟動失敗（{ $error }）
 format-plugin-not-ready = 「{ $name }」在格式化文件之前已停止
-format-plugin-no-access = 「{ $name }」無權讀取這個檔案，無法格式化
+format-plugin-no-access = 「{ $name }」無權讀取此檔案，無法格式化
 format-timeout = 「{ $tool }」超過 { $count } 秒未完成。新安裝的工具首次執行可能較慢，請重試
 format-output-too-large = 「{ $tool }」的輸出超過 { $size } MB
-format-exit-code = 退出碼 { $code }
+format-exit-code = 結束碼 { $code }
 format-killed-by-signal = 被訊號終止
 format-transcript-note = （工作目錄：檔案所在目錄，{ $status }）
-format-tool-error = 「{ $tool }」執行失敗（退出碼 { $code }）
-format-tool-exited = 「{ $tool }」意外退出
-format-no-output = 「{ $tool }」未返回任何輸出
-format-tool-edited-file = 「{ $tool }」直接修改了磁碟上的檔案，請把命令中的 { "{file}" } 改為 { "{temp-file}" }
+format-tool-error = 「{ $tool }」執行失敗（結束碼 { $code }）
+format-tool-exited = 「{ $tool }」意外結束
+format-no-output = 「{ $tool }」未回傳任何輸出
+format-output-unrelated = 「{ $tool }」回傳了與文字無關的輸出，未套用任何變更
+format-tool-edited-file = 「{ $tool }」直接修改了磁碟上的檔案，請將命令中的 { "{file}" } 改為 { "{temp-file}" }
 format-temp-file-local-only = 「{ $tool }」的命令使用 { "{temp-file}" }，僅支援本機的檔案
-format-temp-file-failed = 無法使用臨時檔案：{ $error }
+format-temp-file-failed = 無法使用暫存檔案：{ $error }
 format-output-not-utf8 = 「{ $tool }」的輸出不是 UTF-8 文字
 format-eslint-unreadable = 無法讀取「{ $tool }」的結果
 format-eslint-parse-error = 無法解析
@@ -171,12 +174,12 @@ format-install-list-separator = 、
 format-install-intro =
     Winc 不內建格式化和修復工具，使用系統或專案中已安裝的工具。
     安裝後重試，無需重新啟動 Winc。
-format-install-run-any = 在終端中執行以下任一命令（需先安裝對應的包管理器）：
-format-install-run-here = 在終端中執行（本機可用）：
+format-install-run-any = 在終端機中執行以下任一命令（需先安裝對應的包管理器）：
+format-install-run-here = 在終端機中執行（本機可用）：
 format-install-other = 其他方式：
 format-install-docs = 文件：{ $url }
-format-install-project-declared = 專案的 package.json 已宣告此依賴，安裝專案依賴即可：
-format-install-add-to-project = 新增為專案的開發依賴（與團隊使用同一版本）：
+format-install-project-declared = 專案的 package.json 已宣告此相依項目，安裝專案相依項目即可：
+format-install-add-to-project = 新增為專案的開發相依項目（與團隊使用同一版本）：
 format-install-note-rustfmt = rustfmt 隨 Rust 工具鏈提供；缺失時可使用 rustup 單獨安裝。
 format-install-note-gofmt = gofmt 隨 Go 提供。
 format-install-note-eslint = ESLint 通常安裝在專案中；此命令將安裝 ESLint 並建立設定檔案。
